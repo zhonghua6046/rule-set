@@ -1,0 +1,77 @@
+name: Sync Gemini Rules
+
+on:
+  schedule:
+    - cron: '0 2 * * *' # 每天 UTC 02:00（北京时间 10:00）运行
+  workflow_dispatch:    # 允许在网页端手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch and convert upstream rules
+        run: |
+          curl -fsSL "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list" -o upstream.list
+
+          python3 - << 'EOF'
+          import sys
+
+          with open("upstream.list", "r", encoding="utf-8") as f:
+              lines = [l.strip() for l in f if l.strip() and not l.strip().startswith("#")]
+
+          domains, suffixes, wildcards = [], [], []
+          for line in lines:
+              if line.startswith("+."):
+                  suffixes.append(f"DOMAIN-SUFFIX,{line[2:]}")
+              elif "*" in line:
+                  wildcards.append(f"DOMAIN-WILDCARD,{line}")
+              else:
+                  domains.append(f"DOMAIN,{line}")
+
+          domains = list(dict.fromkeys(domains))
+          suffixes = list(dict.fromkeys(suffixes))
+          wildcards = list(dict.fromkeys(wildcards))
+
+          if not (domains or suffixes or wildcards):
+              print("Error: upstream list is empty", file=sys.stderr)
+              sys.exit(1)
+
+          counts = [f"{len(domains)} DOMAIN", f"{len(suffixes)} DOMAIN-SUFFIX"]
+          if wildcards:
+              counts.append(f"{len(wildcards)} DOMAIN-WILDCARD")
+
+          header = [
+              "# Gemini Rules for Surge & Egern",
+              "# Source: MetaCubeX/meta-rules-dat",
+              "# Upstream: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list",
+              "# Format: Surge RULE-SET (Compatible with Egern)",
+              f"# Entries: {' + '.join(counts)}",
+              "",
+          ]
+
+          sections = [s for s in (domains, suffixes, wildcards) if s]
+          body = "\n\n".join("\n".join(sec) for sec in sections)
+
+          with open("Gemini.list", "w", encoding="utf-8") as f:
+              f.write("\n".join(header) + body + "\n")
+          EOF
+
+          rm -f upstream.list
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet Gemini.list; then
+            echo "No changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Gemini.list
+          git commit -m "chore: sync Gemini.list from upstream"
+          git push
