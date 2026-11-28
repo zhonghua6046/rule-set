@@ -12,6 +12,9 @@ jobs:
   sync-all:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout main branch (for README.md)
+        uses: actions/checkout@v4
+
       - name: Shallow clone MetaCubeX/meta-rules-dat
         run: |
           git clone --depth=1 --branch meta --single-branch \
@@ -68,6 +71,12 @@ jobs:
               print("Error: conversion produced empty output", file=sys.stderr)
               sys.exit(1)
           EOF
+
+      - name: Copy README.md to dist
+        run: |
+          if [ -f README.md ]; then
+            cp README.md dist/README.md
+          fi
 
       - name: Force push to orphan branch surge-rules
         env:
