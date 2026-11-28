@@ -1,0 +1,83 @@
+name: Sync All MetaCubeX Rules
+
+on:
+  schedule:
+    - cron: '0 2 * * *' # 每天北京时间 10:00 自动同步
+  workflow_dispatch:    # 支持手动一键运行
+
+permissions:
+  contents: write
+
+jobs:
+  sync-all:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Shallow clone MetaCubeX/meta-rules-dat
+        run: |
+          git clone --depth=1 --branch meta --single-branch \
+            https://github.com/MetaCubeX/meta-rules-dat.git upstream
+
+      - name: Convert all geosite and geoip lists
+        run: |
+          python3 - << 'EOF'
+          import pathlib, sys
+
+          src_geosite = pathlib.Path("upstream/geo/geosite")
+          src_geoip = pathlib.Path("upstream/geo/geoip")
+          out_geosite = pathlib.Path("dist/geosite")
+          out_geoip = pathlib.Path("dist/geoip")
+          out_geosite.mkdir(parents=True, exist_ok=True)
+          out_geoip.mkdir(parents=True, exist_ok=True)
+
+          geosite_count = 0
+          for f in sorted(src_geosite.glob("*.list")):
+              lines = [l.strip() for l in f.read_text(encoding="utf-8").splitlines()
+                       if l.strip() and not l.strip().startswith("#")]
+              converted = []
+              for line in lines:
+                  if line.startswith("+."):
+                      converted.append(f"DOMAIN-SUFFIX,{line[2:]}")
+                  elif "*" in line:
+                      converted.append(f"DOMAIN-WILDCARD,{line}")
+                  else:
+                      converted.append(f"DOMAIN,{line}")
+              converted = list(dict.fromkeys(converted))
+              if converted:
+                  header = f"# Source: MetaCubeX/meta-rules-dat (geosite/{f.name})\n# Format: Surge RULE-SET (Compatible with Egern)\n\n"
+                  (out_geosite / f.name).write_text(header + "\n".join(converted) + "\n", encoding="utf-8")
+                  geosite_count += 1
+
+          geoip_count = 0
+          for f in sorted(src_geoip.glob("*.list")):
+              lines = [l.strip() for l in f.read_text(encoding="utf-8").splitlines()
+                       if l.strip() and not l.strip().startswith("#")]
+              converted = []
+              for line in lines:
+                  if ":" in line:
+                      converted.append(f"IP-CIDR6,{line},no-resolve")
+                  else:
+                      converted.append(f"IP-CIDR,{line},no-resolve")
+              converted = list(dict.fromkeys(converted))
+              if converted:
+                  header = f"# Source: MetaCubeX/meta-rules-dat (geoip/{f.name})\n# Format: Surge RULE-SET (Compatible with Egern)\n\n"
+                  (out_geoip / f.name).write_text(header + "\n".join(converted) + "\n", encoding="utf-8")
+                  geoip_count += 1
+
+          print(f"Converted {geosite_count} geosite files and {geoip_count} geoip files.")
+          if geosite_count == 0 or geoip_count == 0:
+              print("Error: conversion produced empty output", file=sys.stderr)
+              sys.exit(1)
+          EOF
+
+      - name: Force push to orphan branch surge-rules
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -b surge-rules
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "chore: sync all MetaCubeX rules ($(date -u +'%Y-%m-%d'))"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push --force origin surge-rules
