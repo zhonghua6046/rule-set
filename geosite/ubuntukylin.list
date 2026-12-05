@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ubuntukylin.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,openkylin.top
+DOMAIN-SUFFIX,ubuntukylin.com

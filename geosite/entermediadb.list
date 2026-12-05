@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/entermediadb.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,entermediadb.net
+DOMAIN-SUFFIX,entermediadb.org

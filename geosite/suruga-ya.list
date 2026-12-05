@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/suruga-ya.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,suruga-ya.com
+DOMAIN-SUFFIX,suruga-ya.jp

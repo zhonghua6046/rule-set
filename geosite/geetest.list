@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/geetest.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,geetest.datasink.sensorsdata.cn
+DOMAIN-SUFFIX,geetest.com

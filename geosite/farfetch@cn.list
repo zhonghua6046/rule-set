@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/farfetch@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,farfetch.cn
+DOMAIN-SUFFIX,farfetch.com.cn
+DOMAIN-SUFFIX,farfetch.net.cn

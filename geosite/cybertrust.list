@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cybertrust.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cybertrust.co.jp
+DOMAIN-SUFFIX,cybertrust.ne.jp

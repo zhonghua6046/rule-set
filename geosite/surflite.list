@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/surflite.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,surflite.co
+DOMAIN-SUFFIX,surflite.net

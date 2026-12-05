@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hentaivn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,hentaivn.de
+DOMAIN-SUFFIX,hentaivn.la
+DOMAIN-SUFFIX,hentaivn.net
+DOMAIN-SUFFIX,htvncdn.net

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/realtype.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,realtype.jp
+DOMAIN-SUFFIX,realtype.co.jp

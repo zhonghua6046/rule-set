@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cloudcone.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,clco.cc
+DOMAIN-SUFFIX,cloudc.one
+DOMAIN-SUFFIX,cloudcone.com
+DOMAIN-SUFFIX,cloudcone.net

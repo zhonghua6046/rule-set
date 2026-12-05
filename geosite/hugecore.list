@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hugecore.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,hugecore.net
+DOMAIN-SUFFIX,shareintelli.com
+DOMAIN-SUFFIX,mojidict.com

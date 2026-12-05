@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cdek.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ad-cdek.ru
+DOMAIN-SUFFIX,cdek.shopping
+DOMAIN-SUFFIX,cdek.ru

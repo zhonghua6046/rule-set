@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-ai-ru.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,polza.ai
+DOMAIN-SUFFIX,copymonkey.app
+DOMAIN-SUFFIX,devmachine.ai
+DOMAIN-SUFFIX,gerwin.io
+DOMAIN-SUFFIX,giga.chat
+DOMAIN-SUFFIX,gptunnel.ru
+DOMAIN-SUFFIX,aiesa.ru
+DOMAIN-SUFFIX,robotext.io
+DOMAIN-SUFFIX,rugpt.io
+DOMAIN-SUFFIX,tokenator.top
+DOMAIN-SUFFIX,alice.yandex.net
+DOMAIN-SUFFIX,alice.yandex.ru
+DOMAIN-SUFFIX,alicepro.yandex.ru

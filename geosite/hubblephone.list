@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hubblephone.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,hubblephone.com
+DOMAIN-SUFFIX,tsi.ai

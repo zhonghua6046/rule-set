@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/archlinux.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,archlinux.de
+DOMAIN-SUFFIX,archlinux.org
+DOMAIN-SUFFIX,archlinux.page
+DOMAIN-SUFFIX,archlinuxarm.org
+DOMAIN-SUFFIX,pkgbuild.com
+DOMAIN-SUFFIX,archlinuxcn.org

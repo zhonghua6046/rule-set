@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cylink.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cylink.pro
+DOMAIN-SUFFIX,cylink0122.icu

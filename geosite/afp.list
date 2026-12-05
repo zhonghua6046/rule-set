@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/afp.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,afp.com
+DOMAIN-SUFFIX,afpforum.com

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/usersdrive.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,userdrive.org
+DOMAIN-SUFFIX,usersdrive.com

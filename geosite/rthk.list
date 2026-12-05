@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/rthk.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,etvonline.hk
+DOMAIN-SUFFIX,rthk.hk

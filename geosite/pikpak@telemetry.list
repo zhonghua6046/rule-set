@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/pikpak@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,o4504926511693824.ingest.sentry.io

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-novel.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ptzwx.com
+DOMAIN-SUFFIX,quanben-xiaoshuo.com
+DOMAIN-SUFFIX,quanben.io

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/johren.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,johren.games
+DOMAIN-SUFFIX,johren.net

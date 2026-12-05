@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cavporn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cavporn.com
+DOMAIN-SUFFIX,cavporn.github.io

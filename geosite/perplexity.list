@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/perplexity.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+DOMAIN,pplx-res.cloudinary.com
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai

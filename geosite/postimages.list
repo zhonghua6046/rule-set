@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/postimages.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,postimages.org
+DOMAIN-SUFFIX,postimg.cc

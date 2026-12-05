@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/razer@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,razerapi.com
+DOMAIN-SUFFIX,razersynapse.com
+DOMAIN-SUFFIX,razerzone.com

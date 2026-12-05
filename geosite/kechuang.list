@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/kechuang.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,kechuang.org
+DOMAIN-SUFFIX,kexinshe.com

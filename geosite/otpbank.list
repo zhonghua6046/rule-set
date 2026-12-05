@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/otpbank.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ckb.me
+DOMAIN-SUFFIX,dskbank.bg
+DOMAIN-SUFFIX,ipotekabank.uz
+DOMAIN-SUFFIX,mobiasbanca.md
+DOMAIN-SUFFIX,otpbank.al
+DOMAIN-SUFFIX,otpbank.hu
+DOMAIN-SUFFIX,otpbank.ru
+DOMAIN-SUFFIX,otpbanka.hr
+DOMAIN-SUFFIX,otpbanka.rs
+DOMAIN-SUFFIX,otpbanka.si
+DOMAIN-SUFFIX,otpgroup.info
+DOMAIN-SUFFIX,otpbank.com.ua

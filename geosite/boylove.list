@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/boylove.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,boylove.cc
+DOMAIN-SUFFIX,boylove.live
+DOMAIN-SUFFIX,boylove1.cc
+DOMAIN-SUFFIX,boyloves.cc
+DOMAIN-SUFFIX,fuhouse.club

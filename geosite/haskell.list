@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/haskell.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,haskell.org
+DOMAIN-SUFFIX,haskellstack.org
+DOMAIN-SUFFIX,stackage.org

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/stage1st.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,saraba1st.com
+DOMAIN-SUFFIX,stage1st.com

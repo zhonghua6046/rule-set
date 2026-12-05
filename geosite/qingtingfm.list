@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/qingtingfm.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,qingting.fm
+DOMAIN-SUFFIX,qtfm.cn

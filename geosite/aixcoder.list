@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/aixcoder.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,aixcoder.com
+DOMAIN-SUFFIX,nnthink.com

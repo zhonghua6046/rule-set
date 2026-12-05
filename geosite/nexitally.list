@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nexitally.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nexitally.com
+DOMAIN-SUFFIX,nexitallysafe.com
+DOMAIN-SUFFIX,nexitcore.com

@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/quora.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,www.quora.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,qr.ae
+DOMAIN-SUFFIX,quora.com
+DOMAIN-SUFFIX,quoracdn.net
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,poecdn.net

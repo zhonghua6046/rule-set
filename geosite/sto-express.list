@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/sto-express.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,sto-express.cn
+DOMAIN-SUFFIX,sto-express.com
+DOMAIN-SUFFIX,sto.cn
+DOMAIN-SUFFIX,stointl.com
+DOMAIN-SUFFIX,stosolution.com
+DOMAIN-SUFFIX,sto-express.com.cn

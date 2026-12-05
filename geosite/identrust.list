@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/identrust.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,identrust.com
+DOMAIN-SUFFIX,identrust.net
+DOMAIN-SUFFIX,identrust.co.uk

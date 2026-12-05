@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/standardchartered.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,standchartbank.sc.omtrdc.net
+DOMAIN,standchartbank.tt.omtrdc.net
+DOMAIN-SUFFIX,sc.com
+DOMAIN-SUFFIX,standardchartered.com

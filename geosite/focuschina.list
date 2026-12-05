@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/focuschina.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,focuschina.com
+DOMAIN-SUFFIX,made-in-china.com
+DOMAIN-SUFFIX,micstatic.com
+DOMAIN-SUFFIX,trademessenger.com
+DOMAIN-SUFFIX,vemic.com

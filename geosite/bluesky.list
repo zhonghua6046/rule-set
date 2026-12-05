@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bluesky.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bsky.app
+DOMAIN-SUFFIX,bsky.network
+DOMAIN-SUFFIX,bsky.social

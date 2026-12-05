@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/uber.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,uber-assets.com
+DOMAIN-SUFFIX,uber.com
+DOMAIN-SUFFIX,ubereats.com

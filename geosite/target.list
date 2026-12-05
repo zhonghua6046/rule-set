@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/target.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,target
+DOMAIN-SUFFIX,target.com
+DOMAIN-SUFFIX,targetimg1.com

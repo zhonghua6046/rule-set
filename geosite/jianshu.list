@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jianshu.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,jianshu.com
+DOMAIN-SUFFIX,jianshu.io
+DOMAIN-SUFFIX,jianshuapi.com

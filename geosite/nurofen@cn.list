@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nurofen@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nurofen.cn
+DOMAIN-SUFFIX,nurofen.com.cn

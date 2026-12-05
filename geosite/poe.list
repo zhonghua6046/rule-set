@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/poe.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,poecdn.net

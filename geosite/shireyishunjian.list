@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/shireyishunjian.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,shireyishunjian.com
+DOMAIN-SUFFIX,yingpianqu.com

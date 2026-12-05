@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/capitalonline.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,capitalonline.net
+DOMAIN-SUFFIX,mirrors.yun-idc.com

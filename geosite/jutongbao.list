@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jutongbao.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,guanggaotongapp.cn
+DOMAIN-SUFFIX,jutongbao.online
+DOMAIN-SUFFIX,jutongbao.top

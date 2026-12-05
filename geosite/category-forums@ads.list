@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-forums@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,log.dzen.ru
+DOMAIN-SUFFIX,ms.dzen.ru

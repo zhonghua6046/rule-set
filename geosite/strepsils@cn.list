@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/strepsils@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,strepsils.cn
+DOMAIN-SUFFIX,strepsils.com.cn

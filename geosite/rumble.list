@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/rumble.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,rmbl.ws
+DOMAIN-SUFFIX,rumble.com

@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bandwagonhost.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bandwagonhost.com
+DOMAIN-SUFFIX,bwh1.net
+DOMAIN-SUFFIX,bwh8.net
+DOMAIN-SUFFIX,bwh81.net
+DOMAIN-SUFFIX,bwh88.net
+DOMAIN-SUFFIX,bwh89.net
+DOMAIN-SUFFIX,bwhstatus.com

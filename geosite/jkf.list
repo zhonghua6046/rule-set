@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jkf.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,jkf.net
+DOMAIN-SUFFIX,jkface.net
+DOMAIN-SUFFIX,jkforum.net
+DOMAIN-SUFFIX,jr24h.com
+DOMAIN-SUFFIX,jvid.com

@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/kkbox.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,kfs.io
+DOMAIN-SUFFIX,kk.stream
+DOMAIN-SUFFIX,kkbox.com
+DOMAIN-SUFFIX,kktix.com
+DOMAIN-SUFFIX,kkbox.com.tw

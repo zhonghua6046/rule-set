@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/polocloud.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,polocloud.net
+DOMAIN-SUFFIX,polocloud.xyz

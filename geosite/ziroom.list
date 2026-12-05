@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ziroom.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ziroom.com
+DOMAIN-SUFFIX,ziroomapartment.com

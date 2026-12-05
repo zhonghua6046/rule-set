@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jetbrains-ai.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,grazie.ai
+DOMAIN-SUFFIX,jetbrains.ai
+DOMAIN-SUFFIX,grazie.aws.intellij.net

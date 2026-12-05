@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/pptv.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,pplive.cn
+DOMAIN-SUFFIX,pplive.com
+DOMAIN-SUFFIX,pptv.com

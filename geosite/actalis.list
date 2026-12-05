@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/actalis.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,actalis.com
+DOMAIN-SUFFIX,actalis.it

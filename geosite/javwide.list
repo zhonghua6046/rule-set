@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/javwide.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,javwide.com
+DOMAIN-SUFFIX,javwide.tv

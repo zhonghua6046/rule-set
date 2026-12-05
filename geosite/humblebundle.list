@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/humblebundle.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,hb.imgix.net
+DOMAIN-SUFFIX,humblebundle.com

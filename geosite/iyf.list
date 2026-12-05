@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/iyf.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,iyf.tv
+DOMAIN-SUFFIX,yfsp.tv

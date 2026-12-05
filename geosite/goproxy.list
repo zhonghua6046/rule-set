@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/goproxy.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,goproxy.cn
+DOMAIN-SUFFIX,goproxy.io

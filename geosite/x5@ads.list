@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/x5@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,ads.x5.ru
+DOMAIN,ads.x5media.ru
+DOMAIN,sentry.x5.ru

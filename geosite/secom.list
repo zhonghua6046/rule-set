@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/secom.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,secomtrust.net
+DOMAIN-SUFFIX,secom.co.jp
+DOMAIN-SUFFIX,managedpki.ne.jp

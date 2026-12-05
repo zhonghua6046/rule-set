@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/espressif@!cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,esp32.com
+DOMAIN-SUFFIX,esp8266.com
+DOMAIN-SUFFIX,espressif.com

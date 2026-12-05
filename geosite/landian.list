@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/landian.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,landian.news
+DOMAIN-SUFFIX,lancdn.com
+DOMAIN-SUFFIX,landiannews.com
+DOMAIN-SUFFIX,landian.vip
+DOMAIN-SUFFIX,landian.xyz
+DOMAIN-SUFFIX,ourl.co
+DOMAIN-SUFFIX,wsoso.com

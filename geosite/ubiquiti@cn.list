@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ubiquiti@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,amplifi.com.cn
+DOMAIN-SUFFIX,frontrow.com.cn
+DOMAIN-SUFFIX,ubnt.com
+DOMAIN-SUFFIX,ubnt.com.cn
+DOMAIN-SUFFIX,ui.com.cn
+DOMAIN-SUFFIX,uum.com.cn
+DOMAIN-SUFFIX,uwn.com

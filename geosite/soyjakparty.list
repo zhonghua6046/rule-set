@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/soyjakparty.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,soyjak.party
+DOMAIN-SUFFIX,soyjak.st

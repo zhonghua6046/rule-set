@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/avito@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,stats.avito.ru

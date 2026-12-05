@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ggsel.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ggsel.com
+DOMAIN-SUFFIX,ggsel.net

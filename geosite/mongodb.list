@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mongodb.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,mongodb.com
+DOMAIN-SUFFIX,mongodb.org

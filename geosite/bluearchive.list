@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bluearchive.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bluearchive.jp
+DOMAIN-SUFFIX,bluearchive.nexon.com
+DOMAIN-SUFFIX,bluearchive-cn.com

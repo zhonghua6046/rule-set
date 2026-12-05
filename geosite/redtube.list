@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/redtube.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,livehdcams.com
+DOMAIN-SUFFIX,redtube.com
+DOMAIN-SUFFIX,redtubepremium.com
+DOMAIN-SUFFIX,rdtcdn.com
+DOMAIN-SUFFIX,redtube.com.br

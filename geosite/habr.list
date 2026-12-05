@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/habr.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,habr.com
+DOMAIN-SUFFIX,habrastorage.org

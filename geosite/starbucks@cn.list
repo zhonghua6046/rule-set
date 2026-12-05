@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/starbucks@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,starbucks.com.cn

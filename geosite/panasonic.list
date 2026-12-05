@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/panasonic.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,panasonic
+DOMAIN-SUFFIX,panasonic.com
+DOMAIN-SUFFIX,panasonic.jp
+DOMAIN-SUFFIX,technics.com
+DOMAIN-SUFFIX,panasonic.cn

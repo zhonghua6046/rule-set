@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/blurams.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,blurams.app
+DOMAIN-SUFFIX,blurams.com

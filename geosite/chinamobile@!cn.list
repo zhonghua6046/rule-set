@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/chinamobile@!cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,speedtest.hk.chinamobile.com
+DOMAIN-SUFFIX,speedtestbb.hk.chinamobile.com

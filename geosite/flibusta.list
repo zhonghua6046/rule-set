@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/flibusta.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,flibusta.is
+DOMAIN-SUFFIX,flisland.net

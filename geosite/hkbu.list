@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hkbu.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,hkbu.hk
+DOMAIN-SUFFIX,xn--pssu7ci3q5oge0ai91q.xn--j6w193g
+DOMAIN-SUFFIX,hkbu.edu.hk

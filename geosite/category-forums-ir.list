@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-forums-ir.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,quera.ir
+DOMAIN-SUFFIX,quera.org

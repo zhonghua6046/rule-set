@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/openjsfoundation.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,amp.akamaized.net
+DOMAIN-SUFFIX,openjsf.org
+DOMAIN-SUFFIX,electronjs.org
+DOMAIN-SUFFIX,jquery.com
+DOMAIN-SUFFIX,jquerymobile.com
+DOMAIN-SUFFIX,jqueryui.com
+DOMAIN-SUFFIX,mochajs.org
+DOMAIN-SUFFIX,nodejs.org
+DOMAIN-SUFFIX,amp.dev
+DOMAIN-SUFFIX,ampproject.com
+DOMAIN-SUFFIX,ampproject.net
+DOMAIN-SUFFIX,ampproject.org
+DOMAIN,cdn.ampproject.org

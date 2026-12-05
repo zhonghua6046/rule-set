@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jable.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cdnlab.live
+DOMAIN-SUFFIX,jable.tv
+DOMAIN-SUFFIX,mushroomtrack.com

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/lkcoffee.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,lkcoffee.com
+DOMAIN-SUFFIX,luckincoffeecdn.com
+DOMAIN-SUFFIX,yyds.co

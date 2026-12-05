@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/fontawesome.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,fontawesome.com
+DOMAIN-SUFFIX,fortawesome.com

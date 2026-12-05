@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hentaichen.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,h-chan.me
+DOMAIN-SUFFIX,hentai-chan.com
+DOMAIN-SUFFIX,hentai-chan.live
+DOMAIN-SUFFIX,hentaichan.live
+DOMAIN-SUFFIX,hentaichan.me
+DOMAIN-SUFFIX,imgschan.xyz

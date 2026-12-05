@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/rebrandly.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,rb.gy
+DOMAIN-SUFFIX,rebrandly.com

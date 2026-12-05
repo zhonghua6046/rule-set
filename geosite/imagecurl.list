@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/imagecurl.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,imagecurl.com
+DOMAIN-SUFFIX,imagecurl.org
+DOMAIN-SUFFIX,imgcrl.org

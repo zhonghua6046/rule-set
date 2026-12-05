@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nginx.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nginx.com
+DOMAIN-SUFFIX,nginx.org

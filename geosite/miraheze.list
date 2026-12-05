@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/miraheze.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,miraheze.org

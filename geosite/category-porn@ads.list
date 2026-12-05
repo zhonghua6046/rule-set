@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-porn@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,ad-channel.diwodiwo.xyz
+DOMAIN,ad-display.diwodiwo.xyz
+DOMAIN-SUFFIX,collector.xhamster.com

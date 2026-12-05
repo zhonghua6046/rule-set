@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/dailymotion.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dailymotion.com
+DOMAIN-SUFFIX,dm-event.net
+DOMAIN-SUFFIX,dmcdn.net

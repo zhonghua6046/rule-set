@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/discuz.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,comsenz.com
+DOMAIN-SUFFIX,discuz.net
+DOMAIN-SUFFIX,discuz.org

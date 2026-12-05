@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hainanairlines.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,hainanairlines.com
+DOMAIN-SUFFIX,hnacargo.com
+DOMAIN-SUFFIX,hnair.com
+DOMAIN-SUFFIX,10044.cn

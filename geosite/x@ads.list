@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/x@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ads-twitter.com

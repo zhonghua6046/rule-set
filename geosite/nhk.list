@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nhk.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nhk
+DOMAIN-SUFFIX,nhk.jp
+DOMAIN-SUFFIX,nhkworld.jp
+DOMAIN-SUFFIX,nhk.or.jp

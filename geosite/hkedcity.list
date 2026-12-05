@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hkedcity.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,edcity.hk
+DOMAIN-SUFFIX,hkedcity.net
+DOMAIN-SUFFIX,hkreadingcity.net

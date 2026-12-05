@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hupu.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,hupu.com
+DOMAIN-SUFFIX,hupucdn.com
+DOMAIN-SUFFIX,shihuo.cn
+DOMAIN-SUFFIX,shihuocdn.cn
+DOMAIN-SUFFIX,hoopchina.com.cn

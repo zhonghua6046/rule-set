@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/safepal.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,isafepal.com
+DOMAIN-SUFFIX,safepal.com

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/gamesplanet.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,gamesplanet.com
+DOMAIN-SUFFIX,gametap.com
+DOMAIN-SUFFIX,gpstatic.com

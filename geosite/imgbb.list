@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/imgbb.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ibb.co
+DOMAIN-SUFFIX,imgbb.com
+DOMAIN-SUFFIX,simgbb.com

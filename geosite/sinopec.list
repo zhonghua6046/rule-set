@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/sinopec.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,sinopec-usa.com
+DOMAIN-SUFFIX,sinopec.com
+DOMAIN-SUFFIX,sinopecgroup.com
+DOMAIN-SUFFIX,sinopecsales.com
+DOMAIN-SUFFIX,sinopecnews.com.cn

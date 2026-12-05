@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hcaptcha.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,botstop.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,hcaptchastatus.com

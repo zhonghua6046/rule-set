@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/movefree.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,keepmovingwithmovefree.com
+DOMAIN-SUFFIX,move-free.net
+DOMAIN-SUFFIX,movefrees.com
+DOMAIN-SUFFIX,movefreeoffers.com
+DOMAIN-SUFFIX,movefreerewards.com
+DOMAIN-SUFFIX,schiffvitamins.com
+DOMAIN-SUFFIX,movefree.cn

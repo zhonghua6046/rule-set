@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/certinomis.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,certinomis.com
+DOMAIN-SUFFIX,certinomis.fr

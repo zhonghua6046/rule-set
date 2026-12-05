@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/muji.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,muji.com
+DOMAIN-SUFFIX,muji.eu
+DOMAIN-SUFFIX,muji.net
+DOMAIN-SUFFIX,muji.tw
+DOMAIN-SUFFIX,muji.us
+DOMAIN-SUFFIX,mujikorea.net
+DOMAIN-SUFFIX,muji.com.hk
+DOMAIN-SUFFIX,muji.com.cn

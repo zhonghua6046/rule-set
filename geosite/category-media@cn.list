@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-media@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cn-cdn1.skymansion.net
+DOMAIN-SUFFIX,thetype.cloud
+DOMAIN-SUFFIX,etnet.com.cn
+DOMAIN-SUFFIX,etnetchina.com.cn
+DOMAIN-SUFFIX,tvbc.com.cn

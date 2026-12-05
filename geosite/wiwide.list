@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/wiwide.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,wamawama.com
+DOMAIN-SUFFIX,wiwide.com

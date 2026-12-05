@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bmw@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bmw.com.cn
+DOMAIN-SUFFIX,alphabet.com.cn
+DOMAIN-SUFFIX,alphabet.net.cn

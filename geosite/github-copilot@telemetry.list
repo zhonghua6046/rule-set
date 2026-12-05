@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/github-copilot@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,copilot-telemetry-service.githubusercontent.com
+DOMAIN,copilot-telemetry.githubusercontent.com

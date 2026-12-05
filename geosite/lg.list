@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/lg.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,lgelectronics.122.2o7.net
+DOMAIN-SUFFIX,lg.com
+DOMAIN-SUFFIX,lgappstv.com
+DOMAIN-SUFFIX,lge.com
+DOMAIN-SUFFIX,lgecareers.com
+DOMAIN-SUFFIX,lghvac.com
+DOMAIN-SUFFIX,lghvacstory.com
+DOMAIN-SUFFIX,lgrecyclingprogram.com
+DOMAIN-SUFFIX,lgsalesportal.com
+DOMAIN-SUFFIX,lge.co.kr

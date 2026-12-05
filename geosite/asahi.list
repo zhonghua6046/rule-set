@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/asahi.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,asahishimbun.sc.omtrdc.net
+DOMAIN-SUFFIX,aiasahi.jp
+DOMAIN-SUFFIX,asagaku.com
+DOMAIN-SUFFIX,asahi.com
+DOMAIN-SUFFIX,asahicom.jp
+DOMAIN-SUFFIX,nikkansports.com
+DOMAIN-SUFFIX,asakonet.co.jp

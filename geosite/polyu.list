@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/polyu.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,polyu.hk
+DOMAIN-SUFFIX,polyu.edu.hk
+DOMAIN-SUFFIX,cpce-polyu.edu.hk
+DOMAIN-SUFFIX,speed-polyu.edu.hk
+DOMAIN-SUFFIX,hkcc-polyu.edu.hk

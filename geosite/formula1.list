@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/formula1.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,formula1.com
+DOMAIN-SUFFIX,f1.com
+DOMAIN-SUFFIX,f1tv.com
