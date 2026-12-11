@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/dyna.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dynacw.com
+DOMAIN-SUFFIX,dynacw.co.jp
+DOMAIN-SUFFIX,dynacw.com.cn
+DOMAIN-SUFFIX,dynacw.com.hk
+DOMAIN-SUFFIX,dynacw.com.tw

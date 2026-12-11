@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/yundaex.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ydsys.cn
+DOMAIN-SUFFIX,yundaex.cn
+DOMAIN-SUFFIX,yundaex.com
+DOMAIN-SUFFIX,yundasys.com
+DOMAIN-SUFFIX,yunda56.com
+DOMAIN-SUFFIX,yundalog.com
+DOMAIN-SUFFIX,yundaltl.com
+DOMAIN-SUFFIX,udalogistic.com
+DOMAIN-SUFFIX,udalogistic.cn

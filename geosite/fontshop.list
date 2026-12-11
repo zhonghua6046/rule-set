@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/fontshop.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,fontshop-prod-responsive-images.s3.amazonaws.com
+DOMAIN-SUFFIX,fontbook.com
+DOMAIN-SUFFIX,fontshop.com
+DOMAIN-SUFFIX,fstopimages.com

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/addthis.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,addthis.com
+DOMAIN-SUFFIX,addthiscdn.com
+DOMAIN-SUFFIX,addthisedge.com

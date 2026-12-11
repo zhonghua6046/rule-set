@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ciweimao.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ciweimao.com
+DOMAIN-SUFFIX,hbooker.com
+DOMAIN-SUFFIX,kuangxiangit.com

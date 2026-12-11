@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/discoveryplus.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,disco-api.com
+DOMAIN-SUFFIX,discoveryplus.com
+DOMAIN-SUFFIX,content-ause1-ur-discovery1.uplynk.com

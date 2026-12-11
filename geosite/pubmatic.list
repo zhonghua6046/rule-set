@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/pubmatic.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,pubmatic.com
+DOMAIN-SUFFIX,pubmatic.co.jp

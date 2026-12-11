@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cnbeta.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cnbeta.com
+DOMAIN-SUFFIX,cnbetacdn.com
+DOMAIN-SUFFIX,cnbeta.com.tw

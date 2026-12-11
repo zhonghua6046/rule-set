@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/whoosh.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,whoosh-bike.ru
+DOMAIN-SUFFIX,whoosh.bike

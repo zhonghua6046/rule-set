@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-telemetry@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,crashlyticsreports-pa.googleapis.com
+DOMAIN,firebase-settings.crashlytics.com
+DOMAIN,update.crashlytics.com
+DOMAIN-SUFFIX,cloudflareinsights-cn.com

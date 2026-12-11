@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/catchplay.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,catchplay.com
+DOMAIN-SUFFIX,tra-ww000-cp.akamaized.net

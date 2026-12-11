@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/wps.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,wps.cn
+DOMAIN-SUFFIX,wps.com
+DOMAIN-SUFFIX,wpscdn.cn
+DOMAIN-SUFFIX,wpscdn.com
+DOMAIN-SUFFIX,qwps.cn
+DOMAIN-SUFFIX,kimxz.com
+DOMAIN-SUFFIX,51dzt.com
+DOMAIN-SUFFIX,iciba.com
+DOMAIN-SUFFIX,docer.com
+DOMAIN-SUFFIX,kdocs.cn
+DOMAIN-SUFFIX,wpsmail.net
+DOMAIN-SUFFIX,papocket.com
+DOMAIN-SUFFIX,wpspdf.cn

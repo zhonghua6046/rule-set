@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mubi.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,mubi.com
+DOMAIN-SUFFIX,mubicdn.net

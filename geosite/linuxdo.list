@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/linuxdo.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,ldstatic.com

@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/google-play@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,redirector.c.play.google.com

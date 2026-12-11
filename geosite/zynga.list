@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/zynga.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,zynga.com
+DOMAIN-SUFFIX,zyngaplayersupport.com
+DOMAIN-SUFFIX,zyngapoker.com

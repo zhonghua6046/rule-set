@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/4chan.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,4cdn.org
+DOMAIN-SUFFIX,4chan.org
+DOMAIN-SUFFIX,4channel.org

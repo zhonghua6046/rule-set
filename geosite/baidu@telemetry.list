@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/baidu@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,fclog.baidu.com
+DOMAIN-SUFFIX,pimlog.baidu.com

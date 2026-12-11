@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/coding.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,coding.me
+DOMAIN-SUFFIX,coding.net

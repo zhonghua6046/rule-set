@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cloudflare-ipfs.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cf-ipfs.com
+DOMAIN-SUFFIX,cloudflare-ipfs.com

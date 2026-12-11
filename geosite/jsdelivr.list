@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jsdelivr.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,esm.run
+DOMAIN-SUFFIX,jsdelivr.com
+DOMAIN-SUFFIX,jsdelivr.net

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/deviantart.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,deviantart.com
+DOMAIN-SUFFIX,deviantart.net
+DOMAIN-SUFFIX,da-files.com

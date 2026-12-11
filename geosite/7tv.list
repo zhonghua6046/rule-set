@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/7tv.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,7tv.app
+DOMAIN-SUFFIX,7tv.io

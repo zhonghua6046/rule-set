@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/lantern.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,getlantern.org
+DOMAIN-SUFFIX,lantern.io

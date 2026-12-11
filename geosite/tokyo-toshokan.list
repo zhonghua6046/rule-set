@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/tokyo-toshokan.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,tokyo-tosho.net
+DOMAIN-SUFFIX,tokyotosho.info
+DOMAIN-SUFFIX,tokyotosho.se

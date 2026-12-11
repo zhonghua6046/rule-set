@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/vancl.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,vancl.com
+DOMAIN-SUFFIX,vanclimg.com
+DOMAIN-SUFFIX,vcimg.com

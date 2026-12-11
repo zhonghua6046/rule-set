@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/fflogs.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,fflogs.com
+DOMAIN-SUFFIX,rpglogs.com
+DOMAIN-SUFFIX,rpglogs.cn

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-ads-all@!cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dt.dbankcloud.ru
+DOMAIN-SUFFIX,htrace.wetvinfo.com
+DOMAIN-SUFFIX,analytics.tiktok.com

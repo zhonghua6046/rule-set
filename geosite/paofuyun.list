@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/paofuyun.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,paofu.cloud
+DOMAIN-SUFFIX,paofuyun.me

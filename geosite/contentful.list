@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/contentful.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,contentful.com
+DOMAIN-SUFFIX,ctfassets.net

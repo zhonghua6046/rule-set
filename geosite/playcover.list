@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/playcover.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,playcover.io
+DOMAIN-SUFFIX,playcover.workers.dev

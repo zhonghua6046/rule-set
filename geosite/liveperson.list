@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/liveperson.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,liveperson.net
+DOMAIN-SUFFIX,lpsnmedia.net

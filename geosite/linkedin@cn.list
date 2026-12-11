@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/linkedin@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,licdn.cn
+DOMAIN-SUFFIX,linkedin.cn

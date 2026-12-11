@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/haier.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,casarte.com
+DOMAIN-SUFFIX,ehaier.com
+DOMAIN-SUFFIX,haier.com
+DOMAIN-SUFFIX,haier.net
+DOMAIN-SUFFIX,haiercash.com
+DOMAIN-SUFFIX,haiersmarthomes.com
+DOMAIN-SUFFIX,leader.com.cn

@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/symantec-pki.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,symauth.com
+DOMAIN-SUFFIX,symcb.com
+DOMAIN-SUFFIX,symcd.com
+DOMAIN-SUFFIX,pki.symantec.com
+DOMAIN-SUFFIX,ws.symantec.com

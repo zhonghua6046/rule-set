@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/neowin.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,neow.in
+DOMAIN-SUFFIX,neowin.net

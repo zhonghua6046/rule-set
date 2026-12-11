@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/giffgaff.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,giffgaff.com
+DOMAIN-SUFFIX,giffgaff.design

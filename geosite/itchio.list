@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/itchio.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,itch.io
+DOMAIN-SUFFIX,itch.zone

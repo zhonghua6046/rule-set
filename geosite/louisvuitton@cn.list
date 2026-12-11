@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/louisvuitton@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,louisvuitton.cn
+DOMAIN-SUFFIX,lvcampaign.com

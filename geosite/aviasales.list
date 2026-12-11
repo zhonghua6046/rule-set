@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/aviasales.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,avs.io
+DOMAIN-SUFFIX,aviasales.ru
+DOMAIN-SUFFIX,aviasales.com

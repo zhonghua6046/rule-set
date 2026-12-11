@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/entrust.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,entrust.cn
+DOMAIN-SUFFIX,entrust.com
+DOMAIN-SUFFIX,entrust.net
+DOMAIN-SUFFIX,entrustdatacard.com
+DOMAIN-SUFFIX,affirmtrust.com
+DOMAIN-SUFFIX,atos.net
+DOMAIN-SUFFIX,myatos.net
+DOMAIN-SUFFIX,certificat2.com
+DOMAIN-SUFFIX,trendmicro.com
+DOMAIN,www.entrust.cn

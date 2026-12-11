@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/comodo.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,comodo.com
+DOMAIN-SUFFIX,comodo.net

@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/sber@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,error-tracking.megamarket.tech
+DOMAIN,metrics.21-school.ru
+DOMAIN,sentry.sberauto.com
+DOMAIN,tracing-http.megamarket.tech
+DOMAIN-SUFFIX,clickstream.sberbank.ru

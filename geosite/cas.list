@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cas.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,csdl.ac.cn
+DOMAIN-SUFFIX,iscas.ac.cn
+DOMAIN-SUFFIX,las.ac.cn

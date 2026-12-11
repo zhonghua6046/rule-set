@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/adblock.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,adblockcdn.com
+DOMAIN-SUFFIX,getadblock.com

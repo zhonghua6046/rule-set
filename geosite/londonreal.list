@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/londonreal.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,freedomplatform.tv
+DOMAIN-SUFFIX,londonreal.tv

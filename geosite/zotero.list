@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/zotero.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,zotero.org

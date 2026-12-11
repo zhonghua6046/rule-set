@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/qnap@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,mycloudnas.com
+DOMAIN-SUFFIX,myqnapcloud.cn
+DOMAIN-SUFFIX,qlinkto.cn
+DOMAIN-SUFFIX,qnap.com.cn

@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/chatwhores.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,chatwhores.com
+DOMAIN-SUFFIX,chatwhores.net
+DOMAIN-SUFFIX,chatwhores.org
+DOMAIN-SUFFIX,chatwhores.sex
+DOMAIN-SUFFIX,chatwhores.tv

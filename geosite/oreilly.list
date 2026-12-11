@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/oreilly.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,oreil.ly
+DOMAIN-SUFFIX,oreilly.com
+DOMAIN-SUFFIX,oreilly.review
+DOMAIN-SUFFIX,oreillystatic.com
+DOMAIN-SUFFIX,orl.ly
+DOMAIN-SUFFIX,oreilly.com.cn

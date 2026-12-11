@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/taomee.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,61.com
+DOMAIN-SUFFIX,taomee.com

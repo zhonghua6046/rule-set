@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/boboporn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,boboporn.com
+DOMAIN-SUFFIX,boboporn.net
+DOMAIN-SUFFIX,bobovip.cc
+DOMAIN-SUFFIX,sesez.com

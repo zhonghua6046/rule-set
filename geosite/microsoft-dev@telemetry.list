@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/microsoft-dev@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,dc.services.visualstudio.com
+DOMAIN,rt.services.visualstudio.com

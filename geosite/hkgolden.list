@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hkgolden.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,hkgolden.com
+DOMAIN-SUFFIX,hkgolden.media

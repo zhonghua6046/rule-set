@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/samsung@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,samsung.com.cn
+DOMAIN-SUFFIX,samsungcloudcn.com
+DOMAIN-SUFFIX,samsungeshop.com.cn
+DOMAIN-SUFFIX,samsunghealthcn.com

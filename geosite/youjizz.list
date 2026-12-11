@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/youjizz.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,yjcontentdelivery.com
+DOMAIN-SUFFIX,youjizz.com

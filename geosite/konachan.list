@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/konachan.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,konachan.com
+DOMAIN-SUFFIX,konachan.net

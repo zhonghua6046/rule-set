@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/softether.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,softether.org
+DOMAIN-SUFFIX,softether-download.com

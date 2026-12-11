@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/theinitium.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,theinitium.com
+DOMAIN-SUFFIX,init.shop

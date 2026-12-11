@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/tokyo-sports.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,tospo-keiba.jp
+DOMAIN-SUFFIX,tokyo-sports.co.jp

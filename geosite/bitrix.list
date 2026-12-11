@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bitrix.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,1c-bitrix.ru
+DOMAIN-SUFFIX,bitrix.info
+DOMAIN-SUFFIX,bitrix24.com
+DOMAIN-SUFFIX,bitrix24.net
+DOMAIN-SUFFIX,bitrix24.ru
+DOMAIN-SUFFIX,bitrix24.tech
+DOMAIN-SUFFIX,bitrix24public.com
+DOMAIN-SUFFIX,bitrix24shop.ru
+DOMAIN-SUFFIX,bitrix24site.ru
+DOMAIN-SUFFIX,bitrixphone.com
+DOMAIN-SUFFIX,bitrixsoft.com

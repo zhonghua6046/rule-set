@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/wise.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,wise.com

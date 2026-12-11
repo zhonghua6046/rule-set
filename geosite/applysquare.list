@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/applysquare.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,applysquare.com
+DOMAIN-SUFFIX,applysquare.net

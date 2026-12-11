@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bitsquare.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bisq.io
+DOMAIN-SUFFIX,bisq.network
+DOMAIN-SUFFIX,bitsquare.io

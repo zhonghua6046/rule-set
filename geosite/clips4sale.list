@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/clips4sale.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,c4slive.com
+DOMAIN-SUFFIX,clips4sale.com
+DOMAIN-SUFFIX,videos4sale.com

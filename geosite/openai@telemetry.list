@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/openai@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,browser-intake-datadoghq.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io

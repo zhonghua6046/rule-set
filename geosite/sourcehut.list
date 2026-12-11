@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/sourcehut.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,sourcehut.org
+DOMAIN-SUFFIX,sr.ht

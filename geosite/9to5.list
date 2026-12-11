@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/9to5.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,9to5google.com
+DOMAIN-SUFFIX,9to5mac.com
+DOMAIN-SUFFIX,9to5terminal.com
+DOMAIN-SUFFIX,9to5toys.com
+DOMAIN-SUFFIX,dronedj.com
+DOMAIN-SUFFIX,electrek.co
+DOMAIN-SUFFIX,spaceexplored.com

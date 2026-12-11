@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/dw.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,deutschewelle.h-cdn.com
+DOMAIN-SUFFIX,dw.com

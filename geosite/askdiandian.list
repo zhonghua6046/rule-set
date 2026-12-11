@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/askdiandian.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,askdiandian.com
+DOMAIN-SUFFIX,diandianlife.top

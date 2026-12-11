@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/tendcloud.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,tendcloud.com
+DOMAIN-SUFFIX,talkingdata.com
+DOMAIN-SUFFIX,talkinggame.com
+DOMAIN-SUFFIX,cpatrk.net
+DOMAIN-SUFFIX,tdsdk.cpatrk.net

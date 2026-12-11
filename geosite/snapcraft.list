@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/snapcraft.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,snapcraft.io
+DOMAIN-SUFFIX,snapstore.io

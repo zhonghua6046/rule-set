@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/uc@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ads.uc.cn
+DOMAIN-SUFFIX,adslot.uc.cn

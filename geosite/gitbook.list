@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/gitbook.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,gitbook.com
+DOMAIN-SUFFIX,gitbook.io

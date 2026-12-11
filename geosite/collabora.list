@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/collabora.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,collabora.com
+DOMAIN-SUFFIX,collabora.org
+DOMAIN-SUFFIX,collaboraoffice.com
+DOMAIN-SUFFIX,collabora.co.uk

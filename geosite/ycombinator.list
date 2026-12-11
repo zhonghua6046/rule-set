@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ycombinator.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,startupschool.org
+DOMAIN-SUFFIX,ycombinator.com

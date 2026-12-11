@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-enhance-gaming@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ldmnq.com
+DOMAIN-SUFFIX,lsplayer.com
+DOMAIN-SUFFIX,yeshen.com
+DOMAIN-SUFFIX,heavenlywind.cc
+DOMAIN-SUFFIX,steampp.net
+DOMAIN-SUFFIX,rpglogs.cn

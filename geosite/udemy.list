@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/udemy.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,udemy.com
+DOMAIN-SUFFIX,udemycdn.com

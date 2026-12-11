@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cuinc.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cuinc.tw
+DOMAIN-SUFFIX,cuinc.oen.tw

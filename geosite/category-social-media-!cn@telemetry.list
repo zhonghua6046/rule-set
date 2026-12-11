@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-social-media-!cn@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,stats.vk-portal.net

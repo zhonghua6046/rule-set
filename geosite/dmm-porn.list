@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/dmm-porn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dmmrex.com
+DOMAIN-SUFFIX,fanza.jp
+DOMAIN-SUFFIX,dmm.co.jp

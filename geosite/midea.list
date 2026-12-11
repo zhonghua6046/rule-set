@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/midea.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,midea.com
+DOMAIN-SUFFIX,irsnp.com
+DOMAIN-SUFFIX,littleswan.com
+DOMAIN-SUFFIX,mdcdn.cn
+DOMAIN-SUFFIX,meizgd.com
+DOMAIN-SUFFIX,midea.cn
+DOMAIN-SUFFIX,mideaepayuat.com
+DOMAIN-SUFFIX,msmartlife.cn
+DOMAIN-SUFFIX,msmartlife.com
+DOMAIN-SUFFIX,smartmidea.net
+DOMAIN-SUFFIX,xiaomaigui.com
+DOMAIN-SUFFIX,hualingdq.com.cn
+DOMAIN-SUFFIX,midea.com.cn

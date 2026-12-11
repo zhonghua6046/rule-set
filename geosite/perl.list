@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/perl.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,perl.org
+DOMAIN-SUFFIX,cpan.org
+DOMAIN-SUFFIX,metacpan.org
+DOMAIN-SUFFIX,modperl.pl
+DOMAIN-SUFFIX,perl.apache.org

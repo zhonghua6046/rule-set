@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/imgix.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,imgix.com
+DOMAIN-SUFFIX,imgix.net

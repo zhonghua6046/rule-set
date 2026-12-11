@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/slideshare.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,slideshare.com
+DOMAIN-SUFFIX,slideshare.net
+DOMAIN-SUFFIX,slidesharecdn.com

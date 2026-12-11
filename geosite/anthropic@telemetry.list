@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/anthropic@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,o1158394.ingest.us.sentry.io

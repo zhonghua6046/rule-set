@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/chinaz.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,chinaz.com
+DOMAIN-SUFFIX,chinaz.net

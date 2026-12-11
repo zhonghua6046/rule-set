@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/gree.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,gree.cn
+DOMAIN-SUFFIX,gree.com
+DOMAIN-SUFFIX,greeyun.com
+DOMAIN-SUFFIX,kinghomechina.com
+DOMAIN-SUFFIX,zhlyen.com
+DOMAIN-SUFFIX,gree.com.cn
+DOMAIN-SUFFIX,tosot.com.cn

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bandcamp.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bandcamp.com
+DOMAIN-SUFFIX,bcbits.com

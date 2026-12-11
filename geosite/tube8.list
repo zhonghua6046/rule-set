@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/tube8.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,tube8.com
+DOMAIN-SUFFIX,tube8.fr

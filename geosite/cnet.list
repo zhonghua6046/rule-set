@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cnet.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cnet.com
+DOMAIN-SUFFIX,cnet.de
+DOMAIN-SUFFIX,cnetfrance.fr
+DOMAIN-SUFFIX,download.com
+DOMAIN-SUFFIX,cnet.co.kr

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/douban.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,douban.fm
+DOMAIN-SUFFIX,doubanio.com

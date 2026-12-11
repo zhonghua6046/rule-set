@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/kontur@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,metrika.kontur.ru
+DOMAIN,sentry.kontur.host

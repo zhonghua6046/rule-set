@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/globalvoices.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,globalvoices.org
+DOMAIN-SUFFIX,globalvoicesonline.org

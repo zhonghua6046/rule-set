@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/projectmoon.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,projectmoon.studio
+DOMAIN-SUFFIX,limbuscompany.global
+DOMAIN-SUFFIX,limbuscompanyapi.com
+DOMAIN-SUFFIX,limbuscompanycdn.org

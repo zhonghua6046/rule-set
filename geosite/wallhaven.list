@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/wallhaven.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,wallhaven.cc
+DOMAIN-SUFFIX,whvn.cc

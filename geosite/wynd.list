@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/wynd.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,wyndlabs.ai
+DOMAIN-SUFFIX,wynd.network

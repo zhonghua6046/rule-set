@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/organicmaps.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,omaps.app
+DOMAIN-SUFFIX,organicmaps.app

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/openspeedtest.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,openspeedtest.com
+DOMAIN-SUFFIX,openspeedtest.in
+DOMAIN-SUFFIX,openspeedtest.org
+DOMAIN-SUFFIX,open.cachefly.net

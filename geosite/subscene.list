@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/subscene.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,i.jeded.com
+DOMAIN-SUFFIX,subscene.com

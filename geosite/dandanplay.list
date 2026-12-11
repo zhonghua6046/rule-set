@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/dandanplay.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dandanplay.com
+DOMAIN-SUFFIX,dandanplay.net

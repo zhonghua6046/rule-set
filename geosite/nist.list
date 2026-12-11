@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nist.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nist.gov
+DOMAIN-SUFFIX,time.gov

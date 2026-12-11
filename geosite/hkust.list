@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hkust.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,hkust.hk
+DOMAIN-SUFFIX,xn--pssu7ci2j23mp9ny48b.hk
+DOMAIN-SUFFIX,xn--pssu7ci2j23mp9ny48b.xn--j6w193g
+DOMAIN-SUFFIX,hkust.edu.hk

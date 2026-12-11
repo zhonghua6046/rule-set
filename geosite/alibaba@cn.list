@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/alibaba@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,account-cn.alibabacloud.com
+DOMAIN,api.alibabacloud.com
+DOMAIN,cn.alibabacloud.com
+DOMAIN,status.alibabacloud.com

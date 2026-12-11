@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/anon-v.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,anon-v.com
+DOMAIN-SUFFIX,anon-v.lol

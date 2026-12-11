@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/acer.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,acer-group.com
+DOMAIN-SUFFIX,acer.com
+DOMAIN-SUFFIX,acer.com.cn

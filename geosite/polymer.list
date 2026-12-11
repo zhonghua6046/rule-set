@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/polymer.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,polymer-project.org
+DOMAIN-SUFFIX,polymerproject.org

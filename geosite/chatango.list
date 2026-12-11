@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/chatango.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,chatango.com

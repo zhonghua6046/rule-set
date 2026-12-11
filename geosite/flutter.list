@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/flutter.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,flutter.dev
+DOMAIN-SUFFIX,flutterapp.com
+DOMAIN-SUFFIX,pub.dev

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/54647.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,54647.global
+DOMAIN-SUFFIX,54647.io
+DOMAIN-SUFFIX,54647.online
+DOMAIN-SUFFIX,54647.org

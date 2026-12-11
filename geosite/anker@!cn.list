@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/anker@!cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,anker-in.com
+DOMAIN-SUFFIX,anker.com
+DOMAIN-SUFFIX,ankersolix.com
+DOMAIN-SUFFIX,eufy.com
+DOMAIN-SUFFIX,eufylife.com
+DOMAIN-SUFFIX,eufymake.com
+DOMAIN-SUFFIX,soundcore.com

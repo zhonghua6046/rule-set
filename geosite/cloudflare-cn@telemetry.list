@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cloudflare-cn@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cloudflareinsights-cn.com

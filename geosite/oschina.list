@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/oschina.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,oschina.net
+DOMAIN-SUFFIX,gitee.com
+DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com

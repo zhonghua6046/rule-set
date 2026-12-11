@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mainichi.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,machigoto.jp
+DOMAIN-SUFFIX,mainichi-athletepartners.jp
+DOMAIN-SUFFIX,mainichi.jp
+DOMAIN-SUFFIX,mainichibooks.com
+DOMAIN-SUFFIX,meijinsen.jp
+DOMAIN-SUFFIX,mirailab.tech
+DOMAIN-SUFFIX,mottainai.info
+DOMAIN-SUFFIX,newsgawakaru.com
+DOMAIN-SUFFIX,weekly-economist.com
+DOMAIN-SUFFIX,sponichi.co.jp

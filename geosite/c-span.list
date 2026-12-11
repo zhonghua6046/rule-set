@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/c-span.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,c-span.org
+DOMAIN-SUFFIX,c-spanvideo.org

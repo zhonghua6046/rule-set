@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/kuaiyikeji.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dengguobi.com
+DOMAIN-SUFFIX,houyicaiji.com
+DOMAIN-SUFFIX,jinglingbiaozhu.com

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/lastfm.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,lastfm.freetls.fastly.net
+DOMAIN,lastfm-img.freetls.fastly.net
+DOMAIN,ws.audioscrobbler.com
+DOMAIN-SUFFIX,last.fm

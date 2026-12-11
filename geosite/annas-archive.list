@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/annas-archive.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,annas-archive.gd
+DOMAIN-SUFFIX,annas-archive.gl
+DOMAIN-SUFFIX,annas-archive.in
+DOMAIN-SUFFIX,annas-archive.li
+DOMAIN-SUFFIX,annas-archive.org
+DOMAIN-SUFFIX,annas-archive.pk
+DOMAIN-SUFFIX,annas-archive.pm
+DOMAIN-SUFFIX,annas-archive.se

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nexo.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nexo.com
+DOMAIN-SUFFIX,nexo.io

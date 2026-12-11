@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/google-trust-services.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,publicca.googleapis.com
+DOMAIN,preprod-publicca.googleapis.com
+DOMAIN,clients1.google.com
+DOMAIN,pki.google.com
+DOMAIN-SUFFIX,pki.goog
+DOMAIN,pki-goog.l.google.com
+DOMAIN,c.pki.goog
+DOMAIN,i.pki.goog
+DOMAIN,o.pki.goog
+DOMAIN,crl.pki.goog
+DOMAIN,crls.pki.goog
+DOMAIN,ocsp.pki.goog

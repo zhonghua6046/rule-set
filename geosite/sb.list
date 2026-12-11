@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/sb.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dns.sb
+DOMAIN-SUFFIX,ip.gs
+DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,loli.net
+DOMAIN-SUFFIX,sb.sb
+DOMAIN-SUFFIX,sm.ms
+DOMAIN-SUFFIX,u.nu
+DOMAIN-SUFFIX,www.sb

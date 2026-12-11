@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/microsoft-pki.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,crl.microsoft.com
+DOMAIN,mscrl.microsoft.com
+DOMAIN,ocsp.microsoft.com
+DOMAIN,oneocsp.microsoft.com
+DOMAIN,www.microsoft.com
+DOMAIN-SUFFIX,msocsp.com
