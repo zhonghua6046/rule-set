@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/homebrew.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,homebrew.bintray.com
+DOMAIN-SUFFIX,brew.sh

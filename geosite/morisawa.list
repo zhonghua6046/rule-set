@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/morisawa.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,typesquare.com
+DOMAIN-SUFFIX,morisawa.co.jp

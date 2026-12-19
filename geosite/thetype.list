@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/thetype.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,thetype.com
+DOMAIN-SUFFIX,typeisbeautiful.com
+DOMAIN-SUFFIX,thetype.cloud

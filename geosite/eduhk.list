@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/eduhk.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,eduhk.hk
+DOMAIN-SUFFIX,xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g
+DOMAIN-SUFFIX,eduhk.edu.hk

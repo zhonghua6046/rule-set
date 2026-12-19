@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/supersonic.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ssacdn.com
+DOMAIN-SUFFIX,supersonic.com
+DOMAIN-SUFFIX,supersonicads.com
+DOMAIN-SUFFIX,supersonicads-a.akamaihd.net

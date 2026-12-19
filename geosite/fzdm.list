@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/fzdm.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,fzdm.com
+DOMAIN-SUFFIX,fffdm.com

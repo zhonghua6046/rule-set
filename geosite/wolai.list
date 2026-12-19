@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/wolai.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,wolai.com
+DOMAIN-SUFFIX,wol.tv
+DOMAIN-SUFFIX,wostatic.cn

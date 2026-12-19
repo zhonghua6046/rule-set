@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/isgd.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,is.gd
+DOMAIN-SUFFIX,v.gd

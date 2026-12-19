@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/skyperfect.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,skyperfectjsat.space
+DOMAIN-SUFFIX,sptvbroadcast.com
+DOMAIN-SUFFIX,spcc-sp.com
+DOMAIN-SUFFIX,hominis.media
+DOMAIN-SUFFIX,jsati.com
+DOMAIN-SUFFIX,jsatmobile.com
+DOMAIN-SUFFIX,skyperfectv.co.jp

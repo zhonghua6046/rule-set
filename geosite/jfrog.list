@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jfrog.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,d29vzk4ow07wi7.cloudfront.net
+DOMAIN-SUFFIX,jfrog.com
+DOMAIN-SUFFIX,jfrog.org
+DOMAIN-SUFFIX,bintray.com

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/riot@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,leagueoflegends.cn
+DOMAIN-SUFFIX,lpl.com.cn

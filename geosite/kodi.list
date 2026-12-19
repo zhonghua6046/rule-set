@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/kodi.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,kodi.tv
+DOMAIN-SUFFIX,kodi.wiki

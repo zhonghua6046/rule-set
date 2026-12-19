@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cowlevel.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cowlevel.net
+DOMAIN-SUFFIX,cdncl.net

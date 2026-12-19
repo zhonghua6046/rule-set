@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/unext.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nxtv.jp
+DOMAIN-SUFFIX,unext-info.jp
+DOMAIN-SUFFIX,unext.jp
+DOMAIN-SUFFIX,unext.co.jp

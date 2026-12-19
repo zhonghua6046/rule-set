@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/proquest.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,serialssolutions.com
+DOMAIN-SUFFIX,proquest.com

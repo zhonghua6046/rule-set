@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/spankbang.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,spankbang.com
+DOMAIN-SUFFIX,spankbang.party
+DOMAIN-SUFFIX,sb-cd.com

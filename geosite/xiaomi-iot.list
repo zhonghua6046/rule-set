@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/xiaomi-iot.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,miot-spec.org
+DOMAIN-SUFFIX,account.xiaomi.com
+DOMAIN-SUFFIX,cn-ha.mqtt.io.mi.com
+DOMAIN-SUFFIX,ha.api.io.mi.com

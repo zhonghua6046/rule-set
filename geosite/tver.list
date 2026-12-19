@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/tver.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dogatch.jp
+DOMAIN-SUFFIX,gorin.jp
+DOMAIN-SUFFIX,screens-lab.jp
+DOMAIN-SUFFIX,tver.jp
+DOMAIN-SUFFIX,tver.co.jp

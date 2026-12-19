@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/openwrt.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,openwrt.org
+DOMAIN-SUFFIX,lede-project.org

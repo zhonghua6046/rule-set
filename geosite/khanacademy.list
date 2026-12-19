@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/khanacademy.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,khanacademy.org
+DOMAIN-SUFFIX,kastatic.org

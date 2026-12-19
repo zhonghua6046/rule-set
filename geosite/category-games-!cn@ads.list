@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-games-!cn@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,insights-collector.gog.com
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com

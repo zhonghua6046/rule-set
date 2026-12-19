@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/digicert@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dcocsp.cn
+DOMAIN-SUFFIX,digicert.cn

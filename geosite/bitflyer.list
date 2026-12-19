@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bitflyer.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bitflyer.com
+DOMAIN-SUFFIX,bitflyer.jp

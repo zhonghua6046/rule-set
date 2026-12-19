@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/zeplin.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,zeplin.dev
+DOMAIN-SUFFIX,zeplin.io

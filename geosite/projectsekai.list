@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/projectsekai.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,sekai.colorfulpalette.org
+DOMAIN-SUFFIX,pjsekai.sega.jp

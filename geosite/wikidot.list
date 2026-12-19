@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/wikidot.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,wdfiles.com
+DOMAIN-SUFFIX,wikidot.com

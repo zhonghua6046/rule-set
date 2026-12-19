@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/forbes.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,forbes.com
+DOMAIN-SUFFIX,forbesimg.com

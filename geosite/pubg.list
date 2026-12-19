@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/pubg.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,pubg1.battleye.com
+DOMAIN-SUFFIX,kraftonde.com
+DOMAIN-SUFFIX,playbattlegrounds.com
+DOMAIN-SUFFIX,pubg.com

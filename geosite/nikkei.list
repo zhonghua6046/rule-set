@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nikkei.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nikkei.com
+DOMAIN-SUFFIX,nikkei.jp
+DOMAIN-SUFFIX,nikkei4946.com
+DOMAIN-SUFFIX,nikkei-cnbc.co.jp
+DOMAIN-SUFFIX,nikkei.co.jp
+DOMAIN-SUFFIX,nikkeibp.co.jp

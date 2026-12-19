@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/deezer.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,deezer.com
+DOMAIN-SUFFIX,dzcdn.net

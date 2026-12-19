@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mafengwo.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,mafengwo.cn
+DOMAIN-SUFFIX,mafengwo.com
+DOMAIN-SUFFIX,mafengwo.net

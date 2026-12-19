@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hikvision.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,hik-cloud.com
+DOMAIN-SUFFIX,hik-express.com
+DOMAIN-SUFFIX,hikiot.com
+DOMAIN-SUFFIX,hikmall.com
+DOMAIN-SUFFIX,hikvision.com
+DOMAIN-SUFFIX,eziot.com
+DOMAIN-SUFFIX,ezviz.com
+DOMAIN-SUFFIX,ys7.com

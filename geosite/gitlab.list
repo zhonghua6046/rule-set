@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/gitlab.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,gitlab.com
+DOMAIN-SUFFIX,gitlab.io
+DOMAIN-SUFFIX,gitlab.net
+DOMAIN-SUFFIX,gitlab-static.net

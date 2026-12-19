@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/okaapps.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,okaapps.com
+DOMAIN-SUFFIX,zh.okaapps.com

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nic-ru.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nichost.ru
+DOMAIN-SUFFIX,nic.ru
+DOMAIN-SUFFIX,r01.ru
+DOMAIN-SUFFIX,sweb.ru

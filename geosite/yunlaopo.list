@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/yunlaopo.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,doure.net
+DOMAIN-SUFFIX,kuaipa.net
+DOMAIN-SUFFIX,miaopa.net
+DOMAIN-SUFFIX,yunlaopo.cc
+DOMAIN-SUFFIX,yunlaopo.com
+DOMAIN-SUFFIX,yunlaopo.net

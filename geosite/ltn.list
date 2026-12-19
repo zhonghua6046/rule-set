@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ltn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ltn.com.tw
+DOMAIN-SUFFIX,yes123.com.tw

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/faceit.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,faceit-cdn.net
+DOMAIN-SUFFIX,faceit.com
+DOMAIN-SUFFIX,fce.gg

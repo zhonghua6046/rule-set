@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/fonts.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,fonts.com
+DOMAIN-SUFFIX,fonts.net

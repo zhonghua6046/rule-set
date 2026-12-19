@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mucinex.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,mucinex.ca
+DOMAIN-SUFFIX,mucinex.cn
+DOMAIN-SUFFIX,mucinex.com
+DOMAIN-SUFFIX,mucinex.net
+DOMAIN-SUFFIX,mucinex.tv
+DOMAIN-SUFFIX,mucinexprofessional.com
+DOMAIN-SUFFIX,mucinex.co.nz
+DOMAIN-SUFFIX,mucinex.com.cn

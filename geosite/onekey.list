@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/onekey.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,onekey.zendesk.com
+DOMAIN-SUFFIX,onekey-asset.com
+DOMAIN-SUFFIX,onekey.so
+DOMAIN-SUFFIX,onekeycn.com

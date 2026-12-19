@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-entertainment@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,disney.my.sentry.io
+DOMAIN,sentry.ppy.sh
+DOMAIN-SUFFIX,insights-collector.gog.com
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com

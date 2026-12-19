@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/android.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,android.googlesource.com
+DOMAIN-SUFFIX,android
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,androidify.com

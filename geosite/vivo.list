@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/vivo.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,budingscan.com
+DOMAIN-SUFFIX,iqoo.com
+DOMAIN-SUFFIX,vivo.cn
+DOMAIN-SUFFIX,vivo.com
+DOMAIN-SUFFIX,vvstc.com
+DOMAIN-SUFFIX,blueos.com.cn
+DOMAIN-SUFFIX,vivo.com.cn
+DOMAIN-SUFFIX,vivoglobal.com

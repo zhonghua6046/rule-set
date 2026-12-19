@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/openweather.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,openweathermap.org
+DOMAIN-SUFFIX,openweather.co.uk

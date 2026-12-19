@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/pocketcasts.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,pca.st
+DOMAIN-SUFFIX,pocketcasts.com

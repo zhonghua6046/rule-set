@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/vpngate.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,opengw.net
+DOMAIN-SUFFIX,vpngate.jp
+DOMAIN-SUFFIX,vpngate.net

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/lysol@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,lysol.cn
+DOMAIN-SUFFIX,lysol.com.cn

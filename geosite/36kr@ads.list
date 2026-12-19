@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/36kr@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,adx.36kr.com

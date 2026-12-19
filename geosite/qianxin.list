@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/qianxin.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,95015.com
+DOMAIN-SUFFIX,qianxin.com
+DOMAIN-SUFFIX,qianxincdn.com
+DOMAIN-SUFFIX,seclab.online
+DOMAIN-SUFFIX,tianshucup.com
+DOMAIN-SUFFIX,ceati.org.cn
+DOMAIN-SUFFIX,datacon.org.cn

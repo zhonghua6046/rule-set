@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/kingkonglive.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,kingkongapp.com
+DOMAIN-SUFFIX,kingkong.com.tw

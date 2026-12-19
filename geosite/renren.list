@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/renren.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,renren.com
+DOMAIN-SUFFIX,renren-inc.com

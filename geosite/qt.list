@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/qt.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,qt.io
+DOMAIN-SUFFIX,qt-project.org

@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nexon.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nexon.com
+DOMAIN-SUFFIX,nexon.io
+DOMAIN-SUFFIX,nexon.net
+DOMAIN-SUFFIX,nexon.co.jp
+DOMAIN-SUFFIX,nexoncdn.co.kr
+DOMAIN-SUFFIX,nexongames.co.kr

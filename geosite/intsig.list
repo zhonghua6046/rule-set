@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/intsig.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,intsig.com
+DOMAIN-SUFFIX,intsig.net
+DOMAIN-SUFFIX,camscanner.com
+DOMAIN-SUFFIX,camcard.com
+DOMAIN-SUFFIX,qixin.com

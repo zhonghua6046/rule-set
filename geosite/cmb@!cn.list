@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cmb@!cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cmbi.com.hk
+DOMAIN-SUFFIX,cmbwinglungbank.com

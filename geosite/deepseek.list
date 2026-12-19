@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/deepseek.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,deepseeksvc.com

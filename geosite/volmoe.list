@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/volmoe.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,mox.moe
+DOMAIN-SUFFIX,vol.moe

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ixsystems.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ixsystems.com
+DOMAIN-SUFFIX,truenas.com

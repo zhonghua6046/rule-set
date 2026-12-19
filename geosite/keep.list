@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/keep.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,calorietech.com
+DOMAIN-SUFFIX,gotokeep.com
+DOMAIN-SUFFIX,keep.com
+DOMAIN-SUFFIX,keepcdn.com
+DOMAIN-SUFFIX,keep.com.cn

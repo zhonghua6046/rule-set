@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ihuman.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ihuman.com
+DOMAIN-SUFFIX,hongen.com

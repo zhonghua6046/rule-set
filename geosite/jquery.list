@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jquery.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,jquery.com
+DOMAIN-SUFFIX,jquerymobile.com
+DOMAIN-SUFFIX,jqueryui.com

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bamtech.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bamgrid.com
+DOMAIN-SUFFIX,bamtech.net
+DOMAIN-SUFFIX,dmed.technology

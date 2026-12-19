@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/chinatower.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,chinatowercom.cn
+DOMAIN-SUFFIX,china-tower.com
+DOMAIN-SUFFIX,tower0788.com
+DOMAIN-SUFFIX,tower0788.cn
+DOMAIN-SUFFIX,tower.com.cn

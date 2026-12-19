@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/taylorfrancis.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,tandfonline.com
+DOMAIN-SUFFIX,taylorandfrancis.com
+DOMAIN-SUFFIX,taylorfrancis.com
+DOMAIN-SUFFIX,tandf.co.uk

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/dandanzan.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dandanzan.cc
+DOMAIN-SUFFIX,nunuyy.cc

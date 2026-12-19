@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nypost.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nypost.com
+DOMAIN-SUFFIX,nypost.help
+DOMAIN-SUFFIX,nypostreprints.com

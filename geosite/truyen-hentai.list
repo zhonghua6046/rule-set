@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/truyen-hentai.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,truyen-hentai.com
+DOMAIN-SUFFIX,truyen-hentai.fr
+DOMAIN-SUFFIX,truyen-hentai.ru

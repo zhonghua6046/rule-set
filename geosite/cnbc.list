@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cnbc.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cnbc.com
+DOMAIN-SUFFIX,cnbccouncils.com
+DOMAIN-SUFFIX,cnbcfm.com

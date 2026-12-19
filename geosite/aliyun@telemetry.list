@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/aliyun@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
+DOMAIN-SUFFIX,adash.man.aliyuncs.com

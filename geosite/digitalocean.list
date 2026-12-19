@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/digitalocean.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,digitalocean.com
+DOMAIN-SUFFIX,digitalocean-ui.com
+DOMAIN-SUFFIX,digitaloceanspaces.com
+DOMAIN-SUFFIX,do.co
+DOMAIN-SUFFIX,nginxconfig.io
+DOMAIN-SUFFIX,ondigitalocean.com

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/arphic.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,arphic.com
+DOMAIN-SUFFIX,ifontcloud.com
+DOMAIN-SUFFIX,arphic.com.cn
+DOMAIN-SUFFIX,arphic.com.tw

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/tongfang.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,tongfangpc.com
+DOMAIN-SUFFIX,mechrevo.com
+DOMAIN-SUFFIX,thtf.com.cn

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bestbuy@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bestbuy.cn
+DOMAIN-SUFFIX,bestbuy.com.cn
+DOMAIN-SUFFIX,magnoliaav.com.cn

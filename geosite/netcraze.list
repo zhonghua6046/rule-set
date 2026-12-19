@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/netcraze.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,crazedns.ru
+DOMAIN-SUFFIX,netcraze.club
+DOMAIN-SUFFIX,netcraze.link
+DOMAIN-SUFFIX,netcraze.pro
+DOMAIN-SUFFIX,netcraze.ru

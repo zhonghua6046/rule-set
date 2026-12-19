@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/x5@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,sentry.x5.ru

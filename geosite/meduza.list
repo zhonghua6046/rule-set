@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/meduza.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,meduza.io
+DOMAIN-SUFFIX,meduza-flutter.firebaseapp.com

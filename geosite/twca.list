@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/twca.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,twca.com.tw

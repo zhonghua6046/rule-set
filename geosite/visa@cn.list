@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/visa@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,visa.cn
+DOMAIN-SUFFIX,visa.com.cn
+DOMAIN-SUFFIX,financialsoccer.com.cn
+DOMAIN-SUFFIX,practicalmoneyskills.cn
+DOMAIN-SUFFIX,practicalmoneyskills.com.cn
+DOMAIN-SUFFIX,visainfinite.cn
+DOMAIN-SUFFIX,visapay.cn
+DOMAIN-SUFFIX,visaplatinum.cn
+DOMAIN-SUFFIX,visaplatinum.com.cn

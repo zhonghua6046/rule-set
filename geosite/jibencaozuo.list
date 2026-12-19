@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jibencaozuo.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,jbcz.tv
+DOMAIN-SUFFIX,jibencaozuo.com
+DOMAIN-SUFFIX,media.paperclipclub.net

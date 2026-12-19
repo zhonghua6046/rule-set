@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/liepin.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,liepin.com
+DOMAIN-SUFFIX,lietou.com
+DOMAIN-SUFFIX,lietou-static.com

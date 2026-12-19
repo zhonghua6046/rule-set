@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bjyouth.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bjyouth.net
+DOMAIN-SUFFIX,sqqnh.cn
+DOMAIN-SUFFIX,sqqnh.org
+DOMAIN-SUFFIX,bjyouth.gov.cn

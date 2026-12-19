@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-finance@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ifastps.com.cn

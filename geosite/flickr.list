@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/flickr.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,flickr
+DOMAIN-SUFFIX,flic.kr
+DOMAIN-SUFFIX,flickr.com
+DOMAIN-SUFFIX,flickr.net
+DOMAIN-SUFFIX,staticflickr.com

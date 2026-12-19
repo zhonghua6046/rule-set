@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/amap@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,adashx.ut.amap.com
+DOMAIN-SUFFIX,dualstack-logs.amap.com
+DOMAIN-SUFFIX,logs.amap.com
+DOMAIN-SUFFIX,v6-adashx.ut.amap.com

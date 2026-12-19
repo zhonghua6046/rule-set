@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/meadjohnson.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,meadjohnson.com
+DOMAIN-SUFFIX,meadjohnson.net
+DOMAIN-SUFFIX,meadjohnson.com.hk
+DOMAIN-SUFFIX,meadjohnson.com.tw
+DOMAIN-SUFFIX,enfinitas.com.cn
+DOMAIN-SUFFIX,meadjohnson.com.cn

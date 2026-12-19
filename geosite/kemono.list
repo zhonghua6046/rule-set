@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/kemono.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,kemono.cr
+DOMAIN-SUFFIX,kemono.party
+DOMAIN-SUFFIX,kemono.su

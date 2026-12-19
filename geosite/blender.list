@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/blender.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bigbuckbunny.org
+DOMAIN-SUFFIX,blender.org
+DOMAIN-SUFFIX,elephantsdream.org

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mindbox@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,sentry.mindbox.ru
+DOMAIN,sentry.popmechanic.ru

@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/disney@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,disney.my.sentry.io

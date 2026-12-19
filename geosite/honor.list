@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/honor.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,hihonor.cn
+DOMAIN-SUFFIX,hihonor.com
+DOMAIN-SUFFIX,hihonorcdn.com
+DOMAIN-SUFFIX,hihonorcloud.com
+DOMAIN-SUFFIX,honor.cn
+DOMAIN-SUFFIX,honor.com
+DOMAIN-SUFFIX,honorfile.com
+DOMAIN-SUFFIX,honor.com.cn

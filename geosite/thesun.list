@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/thesun.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dreamteamfc.com
+DOMAIN-SUFFIX,page3.com
+DOMAIN-SUFFIX,talksport.com
+DOMAIN-SUFFIX,thesun.ie
+DOMAIN-SUFFIX,sunbingo.co.uk
+DOMAIN-SUFFIX,thescottishsun.co.uk
+DOMAIN-SUFFIX,thesun.co.uk

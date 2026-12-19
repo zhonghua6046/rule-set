@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/curseforge.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,curseforge.com
+DOMAIN-SUFFIX,forgecdn.net

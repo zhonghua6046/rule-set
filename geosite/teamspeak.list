@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/teamspeak.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,myteamspeak.com
+DOMAIN-SUFFIX,teamspeak.com
+DOMAIN-SUFFIX,teamspeak-services.com

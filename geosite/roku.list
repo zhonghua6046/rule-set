@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/roku.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,fandango.com
+DOMAIN-SUFFIX,mgo.com
+DOMAIN-SUFFIX,mgo-images.com
+DOMAIN-SUFFIX,ravm.tv
+DOMAIN-SUFFIX,roku.com
+DOMAIN-SUFFIX,rokutime.com

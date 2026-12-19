@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/pingsx.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,public-us-pingsx.api.clonoth.com
+DOMAIN-SUFFIX,ping.sx

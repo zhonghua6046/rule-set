@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nexusmods.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nexus-cdn.com
+DOMAIN-SUFFIX,nexusmods.com

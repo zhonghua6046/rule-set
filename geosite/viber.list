@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/viber.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,viber.com
+DOMAIN-SUFFIX,viber.co
+DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,vbcdn.com
+DOMAIN-SUFFIX,vbcdn.net
+DOMAIN-SUFFIX,s-bid.rmp.rakuten.com

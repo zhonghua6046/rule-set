@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/rockstar.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,gamedownloads-rockstargames-com.akamaized.net
+DOMAIN,media-rockstargames-com.akamaized.net
+DOMAIN,videos-rockstargames-com.akamaized.net
+DOMAIN-SUFFIX,rockstargames.com
+DOMAIN-SUFFIX,rockstarnorth.com
+DOMAIN-SUFFIX,rsg.ms
+DOMAIN-SUFFIX,rsg.sc

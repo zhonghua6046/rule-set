@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mastercard@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,mastercard.cn
+DOMAIN-SUFFIX,mastercard.com.cn
+DOMAIN-SUFFIX,priceless.com.cn
+DOMAIN-SUFFIX,pricelessbeijing.cn
+DOMAIN-SUFFIX,pricelessbeijing.com.cn
+DOMAIN-SUFFIX,travelex.com.cn

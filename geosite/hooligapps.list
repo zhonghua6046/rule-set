@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hooligapps.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cuntempire.com
+DOMAIN-SUFFIX,cuntwars.com
+DOMAIN-SUFFIX,dirtyleague.com
+DOMAIN-SUFFIX,faptitans.com
+DOMAIN-SUFFIX,hooligapps.com
+DOMAIN-SUFFIX,slotbitches.com
+DOMAIN-SUFFIX,smutstone.com
+DOMAIN-SUFFIX,townofsins.com

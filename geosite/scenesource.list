@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/scenesource.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,predb.me
+DOMAIN-SUFFIX,scenesource.me
+DOMAIN-SUFFIX,scnsrc.me

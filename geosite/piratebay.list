@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/piratebay.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,pirates-forum.org
+DOMAIN-SUFFIX,torrindex.net
+DOMAIN-SUFFIX,thepiratebay.org
+DOMAIN-SUFFIX,apibay.org

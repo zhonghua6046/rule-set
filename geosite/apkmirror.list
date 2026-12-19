@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/apkmirror.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,apkmirror.disqus.com
+DOMAIN-SUFFIX,apkmirror.com

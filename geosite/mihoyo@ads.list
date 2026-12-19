@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mihoyo@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
+DOMAIN-SUFFIX,log-upload.mihoyo.com

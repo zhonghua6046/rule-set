@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/imageshack.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,imageshack.com
+DOMAIN-SUFFIX,imageshack.us

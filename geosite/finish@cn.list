@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/finish@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dishwashingexpert.com.cn
+DOMAIN-SUFFIX,finish.com.cn

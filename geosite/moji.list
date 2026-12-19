@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/moji.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,airnut.com
+DOMAIN-SUFFIX,moji.com
+DOMAIN-SUFFIX,moji001.com
+DOMAIN-SUFFIX,moji002.com
+DOMAIN-SUFFIX,mojicdn.com
+DOMAIN-SUFFIX,mojichina.com
+DOMAIN-SUFFIX,ad.api.moji.com

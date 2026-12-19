@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/heyzo.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,heydoga.com
+DOMAIN-SUFFIX,heyzo.com

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/adidas@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,adidas.cn
+DOMAIN-SUFFIX,adidas.com.cn
+DOMAIN-SUFFIX,adidasspecialtysports.cn

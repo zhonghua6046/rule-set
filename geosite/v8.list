@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/v8.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,v8.dev
+DOMAIN-SUFFIX,v8project.org

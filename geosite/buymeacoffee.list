@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/buymeacoffee.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,buymeacoff.ee
+DOMAIN-SUFFIX,buymeacoffee.com

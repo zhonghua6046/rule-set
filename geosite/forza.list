@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/forza.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,prodforza.blob.core.windows.net
+DOMAIN-SUFFIX,forza.net
+DOMAIN-SUFFIX,forzamotorsport.net
+DOMAIN-SUFFIX,forzaracingchampionship.com
+DOMAIN-SUFFIX,forzarc.com

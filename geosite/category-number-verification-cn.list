@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-number-verification-cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,id6.me
+DOMAIN,opencloud.wostore.cn
+DOMAIN,hs.wosms.cn
+DOMAIN,enrichgw.10010.com
+DOMAIN,hap.10010.com
+DOMAIN-SUFFIX,cmpassport.com

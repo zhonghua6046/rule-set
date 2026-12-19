@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/now.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,now.com
+DOMAIN-SUFFIX,nowe.com
+DOMAIN-SUFFIX,nowe.hk
+DOMAIN-SUFFIX,now-tv.com
+DOMAIN-SUFFIX,now-ashare.com
+DOMAIN-SUFFIX,now.com.hk

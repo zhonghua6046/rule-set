@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/coinone.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,coinonecore.com
+DOMAIN-SUFFIX,coinonecorp.com
+DOMAIN-SUFFIX,coinone.co.kr

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/inshot.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,inshot.cc
+DOMAIN-SUFFIX,inshot.com
+DOMAIN-SUFFIX,inshotapp.com

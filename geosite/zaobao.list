@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/zaobao.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,zaobao.com
+DOMAIN-SUFFIX,zaobao.sg
+DOMAIN-SUFFIX,zaobao.com.sg

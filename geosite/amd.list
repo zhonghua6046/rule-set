@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/amd.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,amd.com
+DOMAIN-SUFFIX,amdfanstore.com
+DOMAIN-SUFFIX,amdgaming.com
+DOMAIN-SUFFIX,radeon.com
+DOMAIN-SUFFIX,amd.com.cn
+DOMAIN,drivers.amd.com

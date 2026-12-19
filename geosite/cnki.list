@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cnki.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cnki.net
+DOMAIN-SUFFIX,chndoi.org
+DOMAIN-SUFFIX,cnki.com.cn

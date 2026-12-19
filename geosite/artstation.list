@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/artstation.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,artstation.com
+DOMAIN-SUFFIX,artstationmedia.com

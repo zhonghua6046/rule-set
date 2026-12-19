@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/phoenix.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,fengcx.com
+DOMAIN-SUFFIX,ifeng.com
+DOMAIN-SUFFIX,ifengimg.com
+DOMAIN-SUFFIX,phoenixcenter.cn
+DOMAIN-SUFFIX,fengedu.com
+DOMAIN-SUFFIX,ifengweekly.com

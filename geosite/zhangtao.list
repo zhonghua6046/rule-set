@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/zhangtao.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,mob.com
+DOMAIN-SUFFIX,sharesdk.cn
+DOMAIN-SUFFIX,accuratead.cn
+DOMAIN-SUFFIX,dutils.com
+DOMAIN-SUFFIX,hiaiabc.com
+DOMAIN-SUFFIX,mobsdks.com
+DOMAIN-SUFFIX,tec73.com
+DOMAIN-SUFFIX,yksdks.com

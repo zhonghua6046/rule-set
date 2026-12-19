@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jinshuju.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,jinshuju.net
+DOMAIN-SUFFIX,jinshujucdn.com
+DOMAIN-SUFFIX,jsj.top

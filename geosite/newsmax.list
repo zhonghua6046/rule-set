@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/newsmax.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,andysparis.com
+DOMAIN-SUFFIX,newsmax.com
+DOMAIN-SUFFIX,newsmax.in
+DOMAIN-SUFFIX,newsmaxtv.com

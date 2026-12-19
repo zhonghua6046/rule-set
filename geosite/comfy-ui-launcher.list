@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/comfy-ui-launcher.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,oystermercury.top

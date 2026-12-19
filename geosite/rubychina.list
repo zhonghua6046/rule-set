@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/rubychina.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ruby-china.org
+DOMAIN-SUFFIX,rubyconfchina.org

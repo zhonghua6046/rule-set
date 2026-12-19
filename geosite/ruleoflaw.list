@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ruleoflaw.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,rolfoundation.org
+DOMAIN-SUFFIX,rolsociety.org

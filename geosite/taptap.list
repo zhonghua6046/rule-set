@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/taptap.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,tapapks.com
+DOMAIN-SUFFIX,tapimg.com
+DOMAIN-SUFFIX,tapimg.net
+DOMAIN-SUFFIX,taptap.cn
+DOMAIN-SUFFIX,taptap.com
+DOMAIN-SUFFIX,taptapdada.com
+DOMAIN-SUFFIX,taptap.io

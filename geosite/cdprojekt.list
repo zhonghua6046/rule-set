@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cdprojekt.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cdpred.services
+DOMAIN-SUFFIX,cdprojekt.com
+DOMAIN-SUFFIX,cdprojekt.red
+DOMAIN-SUFFIX,cdprojektred.com
+DOMAIN-SUFFIX,cyberpunk.net
+DOMAIN-SUFFIX,playgwent.com
+DOMAIN-SUFFIX,thewitcher.com

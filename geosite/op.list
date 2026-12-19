@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/op.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,opgg-static.akamaized.net
+DOMAIN-SUFFIX,op.gg

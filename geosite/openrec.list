@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/openrec.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,dqd0jw5gvbchn.cloudfront.net
+DOMAIN-SUFFIX,openrec.tv

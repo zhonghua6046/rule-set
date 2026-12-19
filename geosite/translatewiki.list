@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/translatewiki.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,translatewiki.net
+DOMAIN-SUFFIX,translatewiki.org

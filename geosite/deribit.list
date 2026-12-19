@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/deribit.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,deribit.cdn.prismic.io
+DOMAIN-SUFFIX,deribit.com

@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/woolite.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,woolite.ca
+DOMAIN-SUFFIX,woolite.com
+DOMAIN-SUFFIX,woolite.pl
+DOMAIN-SUFFIX,woolite.us
+DOMAIN-SUFFIX,woolitecarpet.com
+DOMAIN-SUFFIX,woolite.cn
+DOMAIN-SUFFIX,woolite.com.cn

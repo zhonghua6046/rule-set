@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/wwe.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,wwe.com
+DOMAIN-SUFFIX,wwe9.com

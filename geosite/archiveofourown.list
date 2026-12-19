@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/archiveofourown.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ao3.org
+DOMAIN-SUFFIX,archiveofourown.org
+DOMAIN-SUFFIX,archiveofourown.com
+DOMAIN-SUFFIX,archiveofourown.net

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/csis.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,csis-prod.s3.amazonaws.com
+DOMAIN-SUFFIX,csis.org

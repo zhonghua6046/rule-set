@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hkbn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,csifund.org
+DOMAIN-SUFFIX,hkbn.net
+DOMAIN-SUFFIX,hkbnes.net
+DOMAIN-SUFFIX,jos.com
+DOMAIN-SUFFIX,hkbn.com.hk
+DOMAIN-SUFFIX,speedtest.com.hk

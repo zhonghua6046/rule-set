@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/zuoyebang.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,zuoyebang.cc
+DOMAIN-SUFFIX,zuoyebang.com
+DOMAIN-SUFFIX,zybang.com
+DOMAIN-SUFFIX,kuaiduizuoye.com
+DOMAIN-SUFFIX,syh.zybang.com

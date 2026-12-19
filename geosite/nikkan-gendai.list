@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nikkan-gendai.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,gendai.net
+DOMAIN-SUFFIX,nikkan-gendai.com

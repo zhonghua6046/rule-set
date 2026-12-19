@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/libgen.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,libgen.life
+DOMAIN-SUFFIX,libgen.fun
+DOMAIN-SUFFIX,library.lol
+DOMAIN-SUFFIX,libgen.is
+DOMAIN-SUFFIX,libgen.me
+DOMAIN-SUFFIX,libgen.rs
+DOMAIN-SUFFIX,libgen.st
+DOMAIN-SUFFIX,gen.lib.rus.ec

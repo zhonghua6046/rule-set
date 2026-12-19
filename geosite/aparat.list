@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/aparat.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,aparat.com
+DOMAIN-SUFFIX,aparatkids.com
+DOMAIN-SUFFIX,aparatsport.com

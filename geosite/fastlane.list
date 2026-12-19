@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/fastlane.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,fastlane.ci
+DOMAIN-SUFFIX,fastlane.tools

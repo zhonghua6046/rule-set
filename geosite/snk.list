@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/snk.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
+DOMAIN-SUFFIX,snkplaymore.info
+DOMAIN-SUFFIX,snk-corp.co.jp

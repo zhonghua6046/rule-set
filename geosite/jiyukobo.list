@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jiyukobo.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,jiyu-kobo.co.jp

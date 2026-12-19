@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/sslcom.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ssl.com
+DOMAIN-SUFFIX,sslcom.cn

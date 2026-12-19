@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/test-ipv6@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,testipv6.cn

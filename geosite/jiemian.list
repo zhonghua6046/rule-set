@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/jiemian.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cailianpress.com
+DOMAIN-SUFFIX,chinastarmarket.cn
+DOMAIN-SUFFIX,cls.cn
+DOMAIN-SUFFIX,jiemian.com
+DOMAIN-SUFFIX,jingpt.com
+DOMAIN-SUFFIX,lanjinger.com
+DOMAIN-SUFFIX,moer.cn
+DOMAIN-SUFFIX,jiemian.com.cn

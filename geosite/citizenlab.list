@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/citizenlab.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,citizenlab.ca
+DOMAIN-SUFFIX,citizenlab.org

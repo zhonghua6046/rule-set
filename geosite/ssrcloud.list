@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ssrcloud.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,airport-gov-cn.com
+DOMAIN-SUFFIX,cnix-gov-cn.com
+DOMAIN-SUFFIX,xn--d4ty0ojsqzfd.com

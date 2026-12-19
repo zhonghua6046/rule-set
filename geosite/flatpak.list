@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/flatpak.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,flathub.org
+DOMAIN-SUFFIX,flatpak.org

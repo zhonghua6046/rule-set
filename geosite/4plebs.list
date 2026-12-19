@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/4plebs.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,4pcdn.org
+DOMAIN-SUFFIX,4plebs.org

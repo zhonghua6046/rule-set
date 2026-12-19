@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/twilio.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,twilio.com
+DOMAIN-SUFFIX,twilio.jp
+DOMAIN-SUFFIX,tytch.com

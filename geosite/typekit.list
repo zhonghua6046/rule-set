@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/typekit.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,typekit.com
+DOMAIN-SUFFIX,typekit.net

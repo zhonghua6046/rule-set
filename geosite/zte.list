@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/zte.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nubia.cn
+DOMAIN-SUFFIX,nubia.com
+DOMAIN-SUFFIX,redmagic.com
+DOMAIN-SUFFIX,ztedevices.com
+DOMAIN-SUFFIX,ztemall.com
+DOMAIN-SUFFIX,ztems.com
+DOMAIN-SUFFIX,zte.com.cn

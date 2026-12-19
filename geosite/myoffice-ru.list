@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/myoffice-ru.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,myoffice.ru
+DOMAIN-SUFFIX,myoffice.team
