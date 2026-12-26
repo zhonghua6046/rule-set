@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/auxgroup@!cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,aufit-air.com
+DOMAIN-SUFFIX,aux-global.com
+DOMAIN-SUFFIX,auxair.com
+DOMAIN-SUFFIX,auxcac.cn
+DOMAIN-SUFFIX,auxsmart.com
+DOMAIN-SUFFIX,sanxingelectric.com
+DOMAIN-SUFFIX,shinflow.com

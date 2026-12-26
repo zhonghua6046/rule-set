@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/xiaoyuzhou.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,podcast.xyz
+DOMAIN-SUFFIX,xiaoyuzhoufm.com
+DOMAIN-SUFFIX,xyzcdn.net
+DOMAIN-SUFFIX,xyzfm.link
+DOMAIN-SUFFIX,xyzfm.space

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/java.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,java
+DOMAIN-SUFFIX,java.com
+DOMAIN-SUFFIX,java.net

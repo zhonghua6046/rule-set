@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/amazontrust.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,amazontrust.com
+DOMAIN-SUFFIX,awstrust.com
+DOMAIN-SUFFIX,ss2.us

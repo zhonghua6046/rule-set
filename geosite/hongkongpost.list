@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hongkongpost.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ecert.gov.hk
+DOMAIN-SUFFIX,hongkongpost.gov.hk

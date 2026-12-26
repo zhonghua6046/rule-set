@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/threads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net

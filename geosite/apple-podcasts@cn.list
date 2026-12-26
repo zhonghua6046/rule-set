@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/apple-podcasts@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,amp-api.podcasts.apple.com
+DOMAIN,podcasts.apple.com

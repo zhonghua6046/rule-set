@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/z3x-team.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,easy-jtag.com
+DOMAIN-SUFFIX,z3x-team.com

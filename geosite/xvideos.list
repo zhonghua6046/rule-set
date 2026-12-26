@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/xvideos.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,xv-ru.com
+DOMAIN-SUFFIX,xvideos-ar.com
+DOMAIN-SUFFIX,xvideos-cdn.com
+DOMAIN-SUFFIX,xvideos-india.com
+DOMAIN-SUFFIX,xvideos.com

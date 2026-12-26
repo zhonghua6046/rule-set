@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/pinkcore.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,pinkcore.com
+DOMAIN-SUFFIX,pinkcore.net

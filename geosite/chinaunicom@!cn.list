@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/chinaunicom@!cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,chinaunicom.com.hk
+DOMAIN-SUFFIX,chinaunicomglobal.com
+DOMAIN-SUFFIX,cuguplus.com
+DOMAIN-SUFFIX,cuniq.com
+DOMAIN-SUFFIX,cuniq.sg

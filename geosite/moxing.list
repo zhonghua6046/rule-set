@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/moxing.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,moxing.mobi
+DOMAIN-SUFFIX,moxing.news

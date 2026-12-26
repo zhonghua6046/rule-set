@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/5ch.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,2ch.net
+DOMAIN-SUFFIX,5ch.io
+DOMAIN-SUFFIX,5ch.net

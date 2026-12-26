@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/radiko.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,radiko-cf.com
+DOMAIN-SUFFIX,radiko.jp
+DOMAIN-SUFFIX,smartstream.ne.jp

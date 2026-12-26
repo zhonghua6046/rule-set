@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/gitv.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,gitv.cn
+DOMAIN-SUFFIX,gitv.tv

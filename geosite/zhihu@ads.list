@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/zhihu@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,crash2.zhihu.com
+DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com

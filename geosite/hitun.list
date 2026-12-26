@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hitun.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,hitun.io
+DOMAIN-SUFFIX,xn--90wwvt03e.com

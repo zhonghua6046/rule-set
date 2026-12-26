@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/quip.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,quip-cdn.com
+DOMAIN-SUFFIX,quip.com
+DOMAIN-SUFFIX,quipelements.com

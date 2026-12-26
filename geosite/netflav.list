@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/netflav.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,netflav.com
+DOMAIN-SUFFIX,netflav1.com
+DOMAIN-SUFFIX,netflav5.com

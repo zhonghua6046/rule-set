@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/clubhouse.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,clubhouse.com
+DOMAIN-SUFFIX,clubhouseapi.com
+DOMAIN-SUFFIX,joinclubhouse.com

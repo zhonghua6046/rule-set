@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/agora.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,agora.io
+DOMAIN-SUFFIX,agoraio.cn
+DOMAIN-SUFFIX,agoralab.co
+DOMAIN-SUFFIX,easemob.com
+DOMAIN-SUFFIX,shengwang.cn

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/ap.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ap.org
+DOMAIN-SUFFIX,apnews.com

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/lihkg.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,lih.kg
+DOMAIN-SUFFIX,lihkg.com

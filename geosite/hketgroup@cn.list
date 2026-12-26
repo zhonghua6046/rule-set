@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/hketgroup@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,etnet.com.cn
+DOMAIN-SUFFIX,etnetchina.com.cn

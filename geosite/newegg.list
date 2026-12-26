@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/newegg.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,newegg.com
+DOMAIN-SUFFIX,neweggimages.com

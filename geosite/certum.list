@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/certum.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,certum.pl
+DOMAIN-SUFFIX,ocsp-certum.com
+DOMAIN-SUFFIX,ocsp-responder.com

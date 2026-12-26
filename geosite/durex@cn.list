@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/durex@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,durex.com.cn
+DOMAIN-SUFFIX,durexchina.com.cn
+DOMAIN-SUFFIX,lovesexdurex.cn

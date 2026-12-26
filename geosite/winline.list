@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/winline.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,win-line.ru
+DOMAIN-SUFFIX,winline.ru
+DOMAIN-SUFFIX,winlinebet.ru

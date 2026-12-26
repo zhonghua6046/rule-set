@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bongacams.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bcicdn.com
+DOMAIN-SUFFIX,bcrncdn.com
+DOMAIN-SUFFIX,bcvcdn.com
+DOMAIN-SUFFIX,bgicdn.com
+DOMAIN-SUFFIX,bongacams.com

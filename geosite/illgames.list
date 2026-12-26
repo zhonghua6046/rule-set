@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/illgames.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,illgames.jp
+DOMAIN-SUFFIX,japan-illgames.com

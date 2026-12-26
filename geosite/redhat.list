@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/redhat.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,redhat.com
+DOMAIN-SUFFIX,redhat.org

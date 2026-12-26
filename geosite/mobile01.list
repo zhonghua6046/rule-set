@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mobile01.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,5i01.com
+DOMAIN-SUFFIX,mobile01.com

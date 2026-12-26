@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/polyv.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,polyv.net
+DOMAIN-SUFFIX,videocc.net

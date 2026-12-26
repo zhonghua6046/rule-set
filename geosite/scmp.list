@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/scmp.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,i-scmp.com
+DOMAIN-SUFFIX,scmp.com

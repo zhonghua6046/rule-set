@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/boxun.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bowenpress.com
+DOMAIN-SUFFIX,boxun.com

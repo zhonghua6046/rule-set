@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/bilibili2.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,bili2.cc
+DOMAIN-SUFFIX,bili888.com
+DOMAIN-SUFFIX,bili999.com

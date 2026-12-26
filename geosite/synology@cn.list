@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/synology@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,quickconnect.cn
+DOMAIN-SUFFIX,synology.cn

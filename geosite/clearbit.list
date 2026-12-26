@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/clearbit.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,clearbit.com
+DOMAIN-SUFFIX,clearbitjs.com
+DOMAIN-SUFFIX,clearbitscripts.com

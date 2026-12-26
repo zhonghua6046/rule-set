@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/flowwow.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,flowwow-images.com
+DOMAIN-SUFFIX,flowwow.com

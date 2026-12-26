@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/swift@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,swiftui.cn
+DOMAIN-SUFFIX,swiftui.com.cn

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/chinaso.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,chinaso.com
+DOMAIN-SUFFIX,pg0.cn

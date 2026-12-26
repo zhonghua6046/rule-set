@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/chegg.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,chegg.com
+DOMAIN-SUFFIX,cheggcdn.com

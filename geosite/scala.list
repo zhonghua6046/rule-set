@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/scala.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,scala-lang.org
+DOMAIN-SUFFIX,scala-sbt.org

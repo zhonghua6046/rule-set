@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/setn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,setn.com
+DOMAIN-SUFFIX,settv.com.tw

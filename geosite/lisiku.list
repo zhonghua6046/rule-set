@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/lisiku.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,lisiku.com
+DOMAIN-SUFFIX,lisiku1.com

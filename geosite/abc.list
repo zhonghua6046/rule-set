@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/abc.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,abc-studios.com
+DOMAIN-SUFFIX,abc.com
+DOMAIN-SUFFIX,abcnews.com
+DOMAIN-SUFFIX,edgedatg.com

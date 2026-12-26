@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/narwal.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,narwal.com
+DOMAIN-SUFFIX,narwaltech.com

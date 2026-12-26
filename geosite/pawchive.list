@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/pawchive.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,pawchive.pw
+DOMAIN-SUFFIX,pawchive.st

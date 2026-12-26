@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mapbox.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,mapbox.cn
+DOMAIN-SUFFIX,mapbox.com

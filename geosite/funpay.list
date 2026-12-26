@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/funpay.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,funpay.com
+DOMAIN-SUFFIX,funpay.ru
+DOMAIN-SUFFIX,sfunpay.com

@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/sonemic.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,glitchwave.com
+DOMAIN-SUFFIX,rateyourmusic.com
+DOMAIN-SUFFIX,rym.fm
+DOMAIN-SUFFIX,snmc.io
+DOMAIN-SUFFIX,sonematic.net
+DOMAIN-SUFFIX,sonemic.com

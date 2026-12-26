@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/boslife.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,boslife.biz
+DOMAIN-SUFFIX,boslife.net

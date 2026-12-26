@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mozilla@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,ads-img.mozilla.org
+DOMAIN,ads.mozilla.org

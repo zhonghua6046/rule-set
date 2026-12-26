@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/fans66.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,fans66.tw
+DOMAIN-SUFFIX,fansking.tw

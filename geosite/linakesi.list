@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/linakesi.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,heiyu.space
+DOMAIN-SUFFIX,lazycat.cloud
+DOMAIN-SUFFIX,linakesi.cn
+DOMAIN-SUFFIX,linakesi.com

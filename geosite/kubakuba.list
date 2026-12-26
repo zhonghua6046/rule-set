@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/kubakuba.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,kubakuba.global
+DOMAIN-SUFFIX,kubakuba1996.com

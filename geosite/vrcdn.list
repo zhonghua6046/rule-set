@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/vrcdn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,vrcdn.cloud
+DOMAIN-SUFFIX,vrcdn.live
+DOMAIN-SUFFIX,vrcdn.video

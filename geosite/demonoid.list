@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/demonoid.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,demonoid.is

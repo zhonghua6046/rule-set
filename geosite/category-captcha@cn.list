@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-captcha@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,challenges.cloudflare-cn.com
+DOMAIN-SUFFIX,recaptcha-cn.net
+DOMAIN-SUFFIX,recaptcha.net

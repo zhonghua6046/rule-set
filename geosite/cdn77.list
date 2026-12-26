@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/cdn77.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,cdn77.com
+DOMAIN-SUFFIX,cdn77.org

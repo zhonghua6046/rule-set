@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/deepin@!cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,deepin.io
+DOMAIN-SUFFIX,deepin.org

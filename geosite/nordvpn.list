@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nordvpn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,nordcdn.com
+DOMAIN-SUFFIX,nordvpn.com

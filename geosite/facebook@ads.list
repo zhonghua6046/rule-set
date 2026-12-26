@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/facebook@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,analytics.facebook.com
+DOMAIN-SUFFIX,facebookads.com
+DOMAIN-SUFFIX,pixel.facebook.com

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/eneba.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,eneba.com
+DOMAIN-SUFFIX,eneba.games

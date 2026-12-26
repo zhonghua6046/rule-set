@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-forums-ru.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,dtf.ru
+DOMAIN-SUFFIX,joyreactor.cc
+DOMAIN-SUFFIX,opennet.dev
+DOMAIN-SUFFIX,opennet.ru
+DOMAIN-SUFFIX,pikabu.ru
+DOMAIN-SUFFIX,prodota.ru
+DOMAIN-SUFFIX,tischenko.su
+DOMAIN-SUFFIX,vc.ru
+DOMAIN-SUFFIX,yap.ru
+DOMAIN-SUFFIX,yapfiles.ru
+DOMAIN-SUFFIX,yaplakal.com

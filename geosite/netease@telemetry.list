@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/netease@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,analytics.163.com
+DOMAIN-SUFFIX,crash.163.com
+DOMAIN-SUFFIX,crashlytics.163.com
+DOMAIN-SUFFIX,sentry.music.163.com

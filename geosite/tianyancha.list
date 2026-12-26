@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/tianyancha.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,jindidata.com
+DOMAIN-SUFFIX,tianyancha.com

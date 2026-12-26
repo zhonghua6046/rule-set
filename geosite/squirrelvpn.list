@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/squirrelvpn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,squirrelgroup.net
+DOMAIN-SUFFIX,squirrelvpn.com

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/goodreads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,goodreads.com
+DOMAIN-SUFFIX,gr-assets.com

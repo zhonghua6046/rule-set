@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/amazon@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,amazon-adsystem.com
+DOMAIN-SUFFIX,serving-sys.com

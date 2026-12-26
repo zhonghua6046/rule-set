@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/manus.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,manuscdn.com

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/flowus.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,allflow.cn
+DOMAIN-SUFFIX,flowus.cn

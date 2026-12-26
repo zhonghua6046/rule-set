@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/nvidia@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,geforce.cn
+DOMAIN-SUFFIX,gputechconf.cn
+DOMAIN-SUFFIX,nvidia.cn
+DOMAIN,cn.download.nvidia.com

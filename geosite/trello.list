@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/trello.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,trello.com
+DOMAIN-SUFFIX,trellocdn.com

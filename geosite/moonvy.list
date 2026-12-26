@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/moonvy.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,moonvy.com
+DOMAIN-SUFFIX,moonvy.cool

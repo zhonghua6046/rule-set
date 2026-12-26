@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/grafanalabs.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,grafana.com
+DOMAIN-SUFFIX,grafana.net

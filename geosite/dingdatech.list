@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/dingdatech.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,diiing.cn
+DOMAIN-SUFFIX,dingdachuxing.com
+DOMAIN-SUFFIX,dingdatech.com
+DOMAIN-SUFFIX,jintdev.com
+DOMAIN-SUFFIX,xiangbababus.com

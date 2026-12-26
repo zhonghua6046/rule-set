@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/streamable.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,embed-cdn.com
+DOMAIN-SUFFIX,streamable.com

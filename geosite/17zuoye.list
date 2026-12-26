@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/17zuoye.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,17zuoye.cn
+DOMAIN-SUFFIX,17zuoye.com
+DOMAIN-SUFFIX,17zuoye.net

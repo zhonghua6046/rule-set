@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/books.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,book.com.tw
+DOMAIN-SUFFIX,books.com.tw

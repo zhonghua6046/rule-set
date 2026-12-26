@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/spacex.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,spacex.com
+DOMAIN-SUFFIX,starlink.com

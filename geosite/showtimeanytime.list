@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/showtimeanytime.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,showtime.com
+DOMAIN-SUFFIX,showtimeanytime.com

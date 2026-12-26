@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/apipost.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,apipost.cn
+DOMAIN-SUFFIX,apipost.net

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/miniso@cn.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,miniso.cn
+DOMAIN-SUFFIX,minisohome.cn
+DOMAIN-SUFFIX,minsio.cn

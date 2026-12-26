@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/asproex.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,asproex.com
+DOMAIN-SUFFIX,asproexapi.com

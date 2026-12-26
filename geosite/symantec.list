@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/symantec.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,symantec.com
+DOMAIN-SUFFIX,symantecliveupdate.com

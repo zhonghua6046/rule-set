@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/kurogames@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,kurogames-ads.com

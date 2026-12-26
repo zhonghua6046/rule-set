@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/shanbay.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,baydn.com
+DOMAIN-SUFFIX,shanbay.com

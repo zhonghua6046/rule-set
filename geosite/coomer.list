@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/coomer.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,coomer.party
+DOMAIN-SUFFIX,coomer.st
+DOMAIN-SUFFIX,coomer.su

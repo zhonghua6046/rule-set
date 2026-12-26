@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/smtiaojiaoshi.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,jhxl.org
+DOMAIN-SUFFIX,xn--sgt856gbjl.cc

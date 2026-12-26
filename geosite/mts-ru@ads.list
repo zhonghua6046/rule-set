@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/mts-ru@ads.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,a.mts.ru
+DOMAIN-SUFFIX,obs.mts.ru

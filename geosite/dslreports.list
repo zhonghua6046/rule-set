@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/dslreports.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,broadbandreports.com
+DOMAIN-SUFFIX,dslr.net
+DOMAIN-SUFFIX,dslreports.com

@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/category-ecommerce-ru@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN,analytics-stage.wildberries.ru
+DOMAIN,analytics.wildberries.ru
+DOMAIN,marketplace-sentry.wb.ru
+DOMAIN,sentry.ozon.ru
+DOMAIN,sentry.wb.ru
+DOMAIN,stats.avito.ru
+DOMAIN,web-analytics.wildberries.ru

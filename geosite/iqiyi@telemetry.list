@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat (geosite/iqiyi@telemetry.list)
+# Format: Surge RULE-SET (Compatible with Egern)
+
+DOMAIN-SUFFIX,ifacelog.iqiyi.com
+DOMAIN-SUFFIX,mbdlog.iqiyi.com
